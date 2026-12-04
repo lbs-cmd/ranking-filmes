@@ -15,7 +15,7 @@ Catálogo anterior: `data/historico/catalogo_2026-11-15.csv`. Serviços: Netflix
 | Telecine | 823 | 10 | 48 | 0 | 1 | 0 | 25 de 25 | 140 | 2027-02-02 |
 | Universal+ | 520 | 61 | 14 | 0 | 0 | 0 | 25 de 25 | 188 | 2027-01-31 |
 
-Chegadas e saídas já consideram as correções da auditoria. Letterboxd: 312 filmes novos consultados, 0 ganharam nota; sem nota: {'sem_imdb_id': 13}.
+Chegadas e saídas já consideram as correções da auditoria. Letterboxd: 312 filmes novos consultados, 273 ganharam nota; sem nota: {'sem_imdb_id': 13, 'nao_encontrado_letterboxd': 6, 'sem_nota_letterboxd': 20}.
 
 ## Correções feitas (data/correcoes_manuais.csv)
 
