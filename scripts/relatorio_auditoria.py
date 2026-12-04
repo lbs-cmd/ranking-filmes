@@ -28,9 +28,12 @@ def main(anterior, lb_antes, sn_antes):
 
     total = Counter(s for f in cat for s in filter(None, f["servicos"].split("|")))
     n_entr, n_sai = Counter(e["servico"] for e in entr), Counter(s["servico"] for s in sai)
-    add = Counter(c["servico"] for c in cor if c["acao"].startswith("adicionado"))
-    rest = Counter(c["servico"] for c in cor if c["acao"] == "restaurado_saida_falsa")
-    rem = Counter(c["servico"] for c in cor if c["acao"].startswith("removido"))
+    # contagens pelos resultados de cada etapa (o log de correções não repete o que
+    # já foi corrigido em auditorias anteriores)
+    add = Counter([c["servico"] for c in cheg if c["resultado"].startswith("adicionado")] +
+                  [m["servico"] for m in mubi if m["resultado"].startswith("adicionado")])
+    rest = Counter(x["servico"] for x in saidas_aud if x["resultado"] == "saida_falsa_restaurada")
+    rem = Counter(m["servico"] for m in mubi if m["resultado"].startswith("removido"))
     am = defaultdict(lambda: [0, 0])
     for a in amostra:
         am[a["servico"]][0] += a["bate"] == "sim"
@@ -60,7 +63,22 @@ def main(anterior, lb_antes, sn_antes):
     L += ["", f"Chegadas e saídas já consideram as correções da auditoria. Letterboxd: {len(novos)} filmes novos "
           f"consultados, {com_nota} ganharam nota; sem nota: {dict(motivos)}.", ""]
 
-    L += ["## Correções feitas (data/correcoes_manuais.csv)", ""]
+    antigas = {(c["imdb_id"] or c["titulo_original"], c["servico"], c["acao"])
+               for c in ler("data/correcoes_manuais.csv") if c["data"] < HOJE}
+    cor = [{**c, "_rec": False} for c in cor]
+    for x in saidas_aud:
+        if x["resultado"] == "saida_falsa_restaurada":
+            chave = (x["imdb_id"] or x["titulo_original"], x["servico"], "restaurado_saida_falsa")
+            if chave in antigas:
+                cor.append({**x, "acao": "restaurado_saida_falsa", "_rec": True})
+    for m in mubi:
+        if m["resultado"].startswith("adicionado"):
+            chave = (m["imdb_id"], m["servico"], m["resultado"])
+            if chave in antigas:
+                cor.append({"imdb_id": m["imdb_id"], "servico": "MUBI", "acao": m["resultado"],
+                            "titulo_original": m["titulo"], "_rec": True})
+    L += ["## Correções feitas (data/correcoes_manuais.csv)", "",
+          "“(recorrente)” = já tinha sido corrigido numa auditoria anterior e o JustWatch voltou a errar.", ""]
     nomes = {"restaurado_saida_falsa": "Saídas falsas desfeitas (o JustWatch ainda tem a oferta FLATRATE)",
              "adicionado_justwatch": "Adicionados com confirmação do JustWatch",
              "adicionado_kubi": "Adicionados só pelo dataset kubi2021/plugin.video.mubi (BR, live) — o JustWatch não confirma",
@@ -70,7 +88,8 @@ def main(anterior, lb_antes, sn_antes):
         itens = [c for c in cor if c["acao"] == acao]
         if itens:
             L += [f"### {titulo} — {len(itens)}", ""]
-            L += [f"- {c['servico']}: {c['titulo_original']} ({c['imdb_id'] or 'sem IMDb'})" for c in itens]
+            L += [f"- {c['servico']}: {c['titulo_original']} ({c['imdb_id'] or 'sem IMDb'})"
+                  + (" (recorrente)" if c["_rec"] else "") for c in itens]
             L.append("")
 
     L += ["## Parte 2 — chegadas de novembro nas listas brasileiras", "",

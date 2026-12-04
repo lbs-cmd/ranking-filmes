@@ -1,229 +1,23 @@
 imdb_id,titulo_original,ano,servico,ultimo_dia,fonte,continua_em
-tt7895852,Inferninho,2019,MUBI,2026-11-15,MUBI dataset (kubi2021),
-tt12037194,Furiosa: A Mad Max Saga,2024,Netflix,2026-11-15,RendaGeek,HBO Max
-tt1850457,Sisters,2015,Netflix,2026-11-15,RendaGeek,
-tt8706884,Prassthanam,2019,Prime Video,2026-11-15,JustWatch,
-,D23 Horizons: Disney Experiences Showcase,2026,Disney+,2026-11-16,JustWatch,
-tt10810850,The Fabulous Filipino Brothers,2021,Netflix,2026-11-16,RendaGeek,
-tt8676426,ザ・ファブル,2019,Netflix,2026-11-16,RendaGeek,
-tt13017204,ザ・ファブル 殺さない殺し屋,2021,Netflix,2026-11-16,RendaGeek,
-tt8373206,About My Father,2023,Telecine,2026-11-16,JustWatch,
-tt13375076,The Pope's Exorcist,2023,Netflix,2026-11-17,RendaGeek,
-tt13677352,โกงพลิกเกม,2021,Netflix,2026-11-17,RendaGeek,
-tt30841606,Rumours,2024,Prime Video,2026-11-17,JustWatch,
-tt0388125,In Her Shoes,2005,Netflix,2026-11-18,RendaGeek,Disney+
-tt15428940,Jules,2023,Netflix,2026-11-18,RendaGeek,
-tt12802724,Garota da Moto,2021,Prime Video,2026-11-18,JustWatch,
-tt7220140,Tribunas Violentas,2016,HBO Max,2026-11-19,JustWatch,
-tt5691670,Under the Silver Lake,2018,HBO Max,2026-11-19,JustWatch,
-tt0082912,Pixote: A Lei do Mais Fraco,1980,Netflix,2026-11-19,RendaGeek,MUBI
-tt8999762,The Brutalist,2024,Prime Video,2026-11-19,JustWatch,
-tt3915174,Puss in Boots: The Last Wish,2022,Universal+,2026-11-19,JustWatch,Telecine
-tt22029066,Elton John Live: Farewell from Dodger Stadium,2022,Disney+,2026-11-20,JustWatch,
-tt24478470,シティーハンター,2024,Netflix,2026-11-20,JustWatch,
-tt0370036,Un dessert pour Constance,2026,MUBI,2026-11-25,JustWatch=2026-11-25; MUBI dataset (kubi2021)=2026-11-27,
-tt1379182,Κυνόδοντας,2009,MUBI,2026-11-25,JustWatch=2026-11-25; MUBI dataset (kubi2021)=2026-11-27,
-tt4996328,Ordinary Angels,2024,Prime Video,2026-11-25,JustWatch,
-tt6314382,Reação em Cadeia,2021,Prime Video,2026-11-25,JustWatch,
-,aespa: Amazon Music Live,2025,Prime Video,2026-11-26,JustWatch,
-tt10954718,Dog Man,2025,Prime Video,2026-11-26,JustWatch,
-tt10551654,Under the Boardwalk,2023,Telecine,2026-11-26,JustWatch,
-tt13455606,Para Onde Voam as Feiticeiras,2020,Telecine,2026-11-27,JustWatch,
-tt1872181,The Amazing Spider-Man 2,2014,Prime Video,2026-11-28,JustWatch,HBO Max|Disney+
-tt6920084,Resident Evil: Welcome to Raccoon City,2021,Universal+,2026-11-28,JustWatch,
-tt35396529,Mountainhead,2025,HBO Max,2026-11-29,JustWatch,
-tt6910282,Bergman Island,2021,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt0017136,Metropolis,1927,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,Telecine
-tt0929632,Precious,2009,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt0053291,Some Like It Hot,1959,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt0053604,The Apartment,1960,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt27722061,The Feeling That the Time for Doing Something Has Passed,2024,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt0103074,Thelma & Louise,1991,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt0114682,"To Wong Foo, Thanks for Everything! Julie Newmar",1995,MUBI,2026-11-29,JustWatch=2026-11-29; MUBI dataset (kubi2021)=2026-12-01,
-tt0303633,American Crime,2004,Prime Video,2026-11-29,JustWatch,
-tt5770836,Desolate,2020,Prime Video,2026-11-29,JustWatch,
-tt1375670,Grown Ups,2010,Prime Video,2026-11-29,JustWatch,Netflix|HBO Max
-tt5583554,Harmony,2018,Prime Video,2026-11-29,JustWatch,
-tt21375602,Love Me,2025,Prime Video,2026-11-29,JustWatch,
-tt0119892,Phoenix,1998,Prime Video,2026-11-29,JustWatch,
-tt0929632,Precious,2009,Prime Video,2026-11-29,JustWatch,
-tt5779228,The Garfield Movie,2024,Prime Video,2026-11-29,JustWatch,
-tt0463854,28 Weeks Later,2007,HBO Max,2026-11-30,JustWatch,Disney+
-tt0052561,Anatomy of a Murder,1959,HBO Max,2026-11-30,JustWatch,
-tt0800308,Appaloosa,2008,HBO Max,2026-11-30,JustWatch,
-tt1436568,Assassination Games,2011,HBO Max,2026-11-30,JustWatch,
-tt0058997,Bunny Lake Is Missing,1965,HBO Max,2026-11-30,JustWatch,
-tt1051904,Goosebumps,2015,HBO Max,2026-11-30,JustWatch,Netflix
-tt0348836,Gothika,2003,HBO Max,2026-11-30,JustWatch,Netflix
-tt3062096,Inferno,2016,HBO Max,2026-11-30,JustWatch,
-tt1617661,Jupiter Ascending,2015,HBO Max,2026-11-30,JustWatch,Netflix
-tt0107362,Last Action Hero,1993,HBO Max,2026-11-30,JustWatch,
-tt1219342,Legend of the Guardians: The Owls of Ga'Hoole,2010,HBO Max,2026-11-30,JustWatch,
-tt0385307,Miss Congeniality 2: Armed and Fabulous,2005,HBO Max,2026-11-30,JustWatch,
-tt0045070,Rancho Notorious,1952,HBO Max,2026-11-30,JustWatch,
-tt0048545,Rebel Without a Cause,1955,HBO Max,2026-11-30,JustWatch,
-tt2592614,Resident Evil: The Final Chapter,2016,HBO Max,2026-11-30,JustWatch,
-tt0449089,RV,2006,HBO Max,2026-11-30,JustWatch,
-tt1700841,Sausage Party,2016,HBO Max,2026-11-30,JustWatch,
-tt0070666,Serpico,1973,HBO Max,2026-11-30,JustWatch,Netflix
-tt0075314,Taxi Driver,1976,HBO Max,2026-11-30,JustWatch,
-tt0443680,The Assassination of Jesse James by the Coward Robert Ford,2007,HBO Max,2026-11-30,JustWatch,
-tt0044391,The Bad and the Beautiful,1952,HBO Max,2026-11-30,JustWatch,
-tt31193791,The Last Showgirl,2024,HBO Max,2026-11-30,JustWatch,
-tt0094332,The Witches of Eastwick,1987,HBO Max,2026-11-30,JustWatch,
-tt3739110,The Yellow Birds,2018,HBO Max,2026-11-30,JustWatch,
-tt6469892,Troll: The Tale of a Tail,2018,HBO Max,2026-11-30,JustWatch,
-tt2334879,White House Down,2013,HBO Max,2026-11-30,JustWatch,
-tt31624258,하이재킹,2024,HBO Max,2026-11-30,JustWatch,
-tt0137363,Arlington Road,1999,Prime Video,2026-11-30,JustWatch,
-tt0064072,Battle of Britain,1969,Prime Video,2026-11-30,JustWatch,
-tt0061452,Casino Royale,1967,Prime Video,2026-11-30,JustWatch,
-tt0381061,Casino Royale,2006,Prime Video,2026-11-30,JustWatch,Universal+
-tt0094862,Child's Play,1988,Prime Video,2026-11-30,JustWatch,Universal+
-tt0062803,Chitty Chitty Bang Bang,1968,Prime Video,2026-11-30,JustWatch,
-tt0088936,Code of Silence,1985,Prime Video,2026-11-30,JustWatch,
-tt5073642,Color Out of Space,2020,Prime Video,2026-11-30,JustWatch,
-tt9204328,Dark Harvest,2023,Prime Video,2026-11-30,JustWatch,
-tt0066995,Diamonds Are Forever,1971,Prime Video,2026-11-30,JustWatch,
-tt0246460,Die Another Day,2002,Prime Video,2026-11-30,JustWatch,
-tt0055928,Dr. No,1962,Prime Video,2026-11-30,JustWatch,
-tt0060355,Duel at Diablo,1966,Prime Video,2026-11-30,JustWatch,
-tt0800027,Feast of Love,2007,Prime Video,2026-11-30,JustWatch,
-tt0082398,For Your Eyes Only,1981,Prime Video,2026-11-30,JustWatch,
-tt0057076,From Russia with Love,1963,Prime Video,2026-11-30,JustWatch,
-tt0113189,GoldenEye,1995,Prime Video,2026-11-30,JustWatch,
-tt0058150,Goldfinger,1964,Prime Video,2026-11-30,JustWatch,
-tt0386588,Hitch,2005,Prime Video,2026-11-30,JustWatch,
-tt2967224,Hot Pursuit,2015,Prime Video,2026-11-30,JustWatch,Universal+
-tt11214590,House of Gucci,2021,Prime Video,2026-11-30,JustWatch,
-tt1292566,How to Be Single,2016,Prime Video,2026-11-30,JustWatch,
-tt0057193,"It's a Mad, Mad, Mad, Mad World",1963,Prime Video,2026-11-30,JustWatch,
-tt0095444,Killer Klowns from Outer Space,1988,Prime Video,2026-11-30,JustWatch,
-tt0067333,Lawman,1971,Prime Video,2026-11-30,JustWatch,
-tt0097742,Licence to Kill,1989,Prime Video,2026-11-30,JustWatch,
-tt0089489,Lifeforce,1985,Prime Video,2026-11-30,JustWatch,
-tt0070328,Live and Let Die,1973,Prime Video,2026-11-30,JustWatch,
-tt0085862,Lone Wolf McQuade,1983,Prime Video,2026-11-30,JustWatch,
-tt4669296,Lords of Chaos,2018,Prime Video,2026-11-30,JustWatch,
-tt6475714,Monster Hunter,2020,Prime Video,2026-11-30,JustWatch,
-tt0079574,Moonraker,1979,Prime Video,2026-11-30,JustWatch,
-tt0085970,Mr. Mom,1983,Prime Video,2026-11-30,JustWatch,
-tt0086006,Never Say Never Again,1983,Prime Video,2026-11-30,JustWatch,
-tt2382320,No Time to Die,2021,Prime Video,2026-11-30,JustWatch,Universal+
-tt4012424,O Filme da Minha Vida,2017,Prime Video,2026-11-30,JustWatch,
-tt0086034,Octopussy,1983,Prime Video,2026-11-30,JustWatch,
-tt0064757,On Her Majesty's Secret Service,1969,Prime Video,2026-11-30,JustWatch,
-tt0093692,Over the Top,1987,Prime Video,2026-11-30,JustWatch,
-tt0830515,Quantum of Solace,2008,Prime Video,2026-11-30,JustWatch,Universal+
-tt0490215,Silence,2017,Prime Video,2026-11-30,JustWatch,MUBI
-tt1074638,Skyfall,2012,Prime Video,2026-11-30,JustWatch,Universal+
-tt0094012,Spaceballs,1987,Prime Video,2026-11-30,JustWatch,
-tt2379713,Spectre,2015,Prime Video,2026-11-30,JustWatch,Universal+
-tt0078767,The Amityville Horror,1979,Prime Video,2026-11-30,JustWatch,
-tt22866358,The Book of Clarence,2024,Prime Video,2026-11-30,JustWatch,
-tt0783238,The Dead Girl,2006,Prime Video,2026-11-30,JustWatch,
-tt0093428,The Living Daylights,1987,Prime Video,2026-11-30,JustWatch,
-tt0081071,The Long Riders,1980,Prime Video,2026-11-30,JustWatch,
-tt0071807,The Man with the Golden Gun,1974,Prime Video,2026-11-30,JustWatch,
-tt1010271,The Poughkeepsie Tapes,2007,Prime Video,2026-11-30,JustWatch,
-tt4504044,The Prodigy,2019,Prime Video,2026-11-30,JustWatch,
-tt0076752,The Spy Who Loved Me,1977,Prime Video,2026-11-30,JustWatch,
-tt0088247,The Terminator,1984,Prime Video,2026-11-30,JustWatch,
-tt0143145,The World Is Not Enough,1999,Prime Video,2026-11-30,JustWatch,
-tt0103074,Thelma & Louise,1991,Prime Video,2026-11-30,JustWatch,
-tt0083190,Thief,1981,Prime Video,2026-11-30,JustWatch,
-tt0059800,Thunderball,1965,Prime Video,2026-11-30,JustWatch,
-tt1365519,Tomb Raider,2018,Prime Video,2026-11-30,JustWatch,Paramount+
-tt0120347,Tomorrow Never Dies,1997,Prime Video,2026-11-30,JustWatch,
-tt0103112,Toy Soldiers,1991,Prime Video,2026-11-30,JustWatch,
-tt0096324,Two Moon Junction,1988,Prime Video,2026-11-30,JustWatch,
-tt0351977,Walking Tall,2004,Prime Video,2026-11-30,JustWatch,
-tt0804550,Walking Tall: The Payback,2007,Prime Video,2026-11-30,JustWatch,
-tt0098635,When Harry Met Sally...,1989,Prime Video,2026-11-30,JustWatch,
-tt0324554,Wicker Park,2004,Prime Video,2026-11-30,JustWatch,
-tt0062512,You Only Live Twice,1967,Prime Video,2026-11-30,JustWatch,
-tt1222817,Zookeeper,2011,Prime Video,2026-11-30,JustWatch,Universal+
-tt7972178,70 Binladens,2019,Telecine,2026-11-30,JustWatch,
-tt0365907,A Walk Among the Tombstones,2014,Telecine,2026-11-30,JustWatch,Prime Video
-tt0281358,A Walk to Remember,2002,Telecine,2026-11-30,JustWatch,Netflix|Prime Video|Paramount+|Universal+
-tt6570098,Ainbo: Spirit of the Amazon,2021,Telecine,2026-11-30,JustWatch,Prime Video
-tt9204164,Bigfoot Family,2020,Telecine,2026-11-30,JustWatch,Universal+
-tt0083658,Blade Runner,1982,Telecine,2026-11-30,JustWatch,Prime Video|HBO Max
-tt0034583,Casablanca,1943,Telecine,2026-11-30,JustWatch,HBO Max
-tt0120632,City of Angels,1998,Telecine,2026-11-30,JustWatch,
-tt0800320,Clash of the Titans,2010,Telecine,2026-11-30,JustWatch,
-tt0090859,Cobra,1986,Telecine,2026-11-30,JustWatch,HBO Max
-tt0233469,Collateral Damage,2002,Telecine,2026-11-30,JustWatch,Netflix|HBO Max
-tt5714470,Come Away,2020,Telecine,2026-11-30,JustWatch,
-tt3104988,Crazy Rich Asians,2018,Telecine,2026-11-30,JustWatch,
-tt0106697,Demolition Man,1993,Telecine,2026-11-30,JustWatch,HBO Max
-tt0106701,Dennis the Menace,1993,Telecine,2026-11-30,JustWatch,
-tt0066999,Dirty Harry,1971,Telecine,2026-11-30,JustWatch,HBO Max
-tt17410332,Distrito 666,2022,Telecine,2026-11-30,JustWatch,
-tt0059113,Doctor Zhivago,1965,Telecine,2026-11-30,JustWatch,
-tt0112883,Don Juan DeMarco,1994,Telecine,2026-11-30,JustWatch,
-tt9855978,Drømmebyggerne,2020,Telecine,2026-11-30,JustWatch,Universal+
-tt0116213,Eraser,1996,Telecine,2026-11-30,JustWatch,HBO Max
-tt6772804,Escape Plan: The Extractors,2019,Telecine,2026-11-30,JustWatch,Netflix|Prime Video|HBO Max
-tt0083944,First Blood,1982,Telecine,2026-11-30,JustWatch,
-tt0031381,Gone with the Wind,1939,Telecine,2026-11-30,JustWatch,HBO Max
-tt1028532,Hachi: A Dog's Tale,2009,Telecine,2026-11-30,JustWatch,Netflix|Prime Video
-tt0480249,I Am Legend,2007,Telecine,2026-11-30,JustWatch,Prime Video
-tt1397514,Journey 2: The Mysterious Island,2012,Telecine,2026-11-30,JustWatch,HBO Max
-tt0373051,Journey to the Center of the Earth,2008,Telecine,2026-11-30,JustWatch,Universal+
-tt1448755,Killer Elite,2011,Telecine,2026-11-30,JustWatch,Netflix|Prime Video|HBO Max
-tt6314690,Les as de la jungle,2017,Telecine,2026-11-30,JustWatch,Prime Video
-tt0093409,Lethal Weapon,1987,Telecine,2026-11-30,JustWatch,Prime Video|HBO Max
-tt0762125,Planet 51,2009,Telecine,2026-11-30,JustWatch,Prime Video
-tt7394816,Primal,2019,Telecine,2026-11-30,JustWatch,Prime Video|HBO Max
-tt0095956,Rambo III,1988,Telecine,2026-11-30,JustWatch,
-tt0089880,Rambo: First Blood Part II,1985,Telecine,2026-11-30,JustWatch,
-tt1677720,Ready Player One,2018,Telecine,2026-11-30,JustWatch,Prime Video|HBO Max
-tt6547170,Reprisal,2018,Telecine,2026-11-30,JustWatch,Prime Video
-tt0110989,Ri¢hie Ri¢h,1994,Telecine,2026-11-30,JustWatch,HBO Max
-tt4532826,Robin Hood,2018,Telecine,2026-11-30,JustWatch,Universal+
-tt13067292,Rogue Hostage,2021,Telecine,2026-11-30,JustWatch,Prime Video
-tt0479997,Season of the Witch,2011,Telecine,2026-11-30,JustWatch,Prime Video|Universal+
-tt17422332,Sem Fôlego,2022,Telecine,2026-11-30,JustWatch,
-tt0117705,Space Jam,1996,Telecine,2026-11-30,JustWatch,HBO Max
-tt0878804,The Blind Side,2009,Telecine,2026-11-30,JustWatch,Netflix|HBO Max
-tt0103855,The Bodyguard,1992,Telecine,2026-11-30,JustWatch,
-tt0289879,The Butterfly Effect,2004,Telecine,2026-11-30,JustWatch,Netflix
-tt0421715,The Curious Case of Benjamin Button,2008,Telecine,2026-11-30,JustWatch,Prime Video
-tt0089218,The Goonies,1985,Telecine,2026-11-30,JustWatch,
-tt0325710,The Last Samurai,2003,Telecine,2026-11-30,JustWatch,Netflix|Prime Video|HBO Max
-tt1754656,The Little Prince,2015,Telecine,2026-11-30,JustWatch,Netflix
-tt0338348,The Polar Express,2004,Telecine,2026-11-30,JustWatch,Netflix|Universal+
-tt0337697,The Prince & Me,2004,Telecine,2026-11-30,JustWatch,
-tt0049730,The Searchers,1956,Telecine,2026-11-30,JustWatch,
-tt8065768,Vic the Viking: The Magic Sword,2019,Telecine,2026-11-30,JustWatch,Prime Video
-tt0443706,Zodiac,2007,Telecine,2026-11-30,JustWatch,HBO Max
-tt2377322,Deliver Us from Evil,2014,Universal+,2026-11-30,JustWatch,HBO Max
-tt1289401,Ghostbusters,2016,Universal+,2026-11-30,JustWatch,Prime Video|HBO Max
-tt2268016,Magic Mike XXL,2015,Universal+,2026-11-30,JustWatch,
-tt1355644,Passengers,2016,Universal+,2026-11-30,JustWatch,Prime Video|HBO Max
-tt1234721,RoboCop,2014,Universal+,2026-11-30,JustWatch,Paramount+
-tt0093870,RoboCop,1987,Universal+,2026-11-30,JustWatch,MUBI
-tt0100502,RoboCop 2,1990,Universal+,2026-11-30,JustWatch,
-tt0107978,RoboCop 3,1993,Universal+,2026-11-30,JustWatch,
-tt1490017,The Lego Movie,2014,Universal+,2026-11-30,JustWatch,HBO Max
-tt0120744,The Man in the Iron Mask,1998,Universal+,2026-11-30,JustWatch,
-,Something's Coming: West Side Story,2021,Disney+,2026-12-01,JustWatch,
-tt3704428,Elvis,2022,HBO Max,2026-12-01,JustWatch,Universal+
-tt21379060,Stalker,2023,Prime Video,2026-12-01,JustWatch,
-tt6566846,Piedade,2019,Telecine,2026-12-01,JustWatch,
-tt8707922,Can You Keep a Secret?,2019,HBO Max,2026-12-03,JustWatch,
-tt0423294,Surf's Up,2007,HBO Max,2026-12-03,JustWatch,
-tt0112722,Copycat,1995,Prime Video,2026-12-03,JustWatch,
-tt0790686,Mirrors,2008,Prime Video,2026-12-03,JustWatch,
-tt7825208,Marighella,2019,Telecine,2026-12-03,JustWatch,
-tt8760708,M3GAN,2022,Universal+,2026-12-03,JustWatch,Telecine
-,Karate Kid: Legends,2025,HBO Max,2026-12-04,JustWatch,
+tt1674782,Karate Kid: Legends,2025,HBO Max,2026-12-04,JustWatch,
+tt3823690,Bill Burr: I'm Sorry You Feel That Way,2014,Netflix,2026-12-04,RendaGeek,
+tt0110099,I.Q.,1994,Netflix,2026-12-04,RendaGeek,
+tt1650554,Kick-Ass 2,2013,Netflix,2026-12-04,RendaGeek,
+tt0369735,Monster-in-Law,2005,Netflix,2026-12-04,RendaGeek,HBO Max
+tt2854926,Tag,2018,Netflix,2026-12-04,RendaGeek,Universal+
+tt0405422,The 40 Year-Old Virgin,2005,Netflix,2026-12-04,RendaGeek,
+tt0112438,The Babysitter,1995,Netflix,2026-12-04,RendaGeek,
+tt0396269,Wedding Crashers,2005,Netflix,2026-12-04,RendaGeek,
 tt1051904,Goosebumps,2015,Prime Video,2026-12-04,JustWatch,Netflix
+,Something's Coming: West Side Story,2021,Disney+,2026-12-05,JustWatch,
+tt2702724,The Boss,2016,Netflix,2026-12-05,RendaGeek,
 tt21360044,Leyenda Viva,2022,Prime Video,2026-12-05,JustWatch,
 tt2076298,葉問4,2019,Prime Video,2026-12-05,JustWatch,
+tt2557478,Pacific Rim: Uprising,2018,Netflix,2026-12-06,RendaGeek,
+tt21378978,Six in the City,2023,Netflix,2026-12-06,RendaGeek,
 tt30788842,Love Hurts,2025,Prime Video,2026-12-06,JustWatch,
-tt18083578,57 Seconds,2023,Telecine,2026-12-06,JustWatch,
+tt1084950,Rachel Getting Married,2008,Netflix,2026-12-07,RendaGeek,
+tt6836936,సాహో,2019,Netflix,2026-12-07,RendaGeek,Prime Video
 tt1077368,Dark Shadows,2012,Universal+,2026-12-08,JustWatch,HBO Max
 tt0055852,Cléo de 5 à 7,1962,MUBI,2026-12-09,JustWatch=2026-12-09; MUBI dataset (kubi2021)=2026-12-11,Telecine
 tt0055032,Jules et Jim,1962,MUBI,2026-12-09,JustWatch=2026-12-09; MUBI dataset (kubi2021)=2026-12-11,Telecine
@@ -231,12 +25,16 @@ tt0056846,La Baie des Anges,1963,MUBI,2026-12-09,JustWatch=2026-12-09; MUBI data
 tt0058985,Le Bonheur,1965,MUBI,2026-12-09,JustWatch=2026-12-09; MUBI dataset (kubi2021)=2026-12-11,
 tt0053198,Les Quatre Cents Coups,1959,MUBI,2026-12-09,JustWatch=2026-12-09; MUBI dataset (kubi2021)=2026-12-11,Telecine
 tt0054156,Paris nous appartient,1961,MUBI,2026-12-09,JustWatch=2026-12-09; MUBI dataset (kubi2021)=2026-12-11,
+tt12358104,Dos,2021,Netflix,2026-12-09,RendaGeek,
+tt1710393,Ismael,2013,Netflix,2026-12-09,RendaGeek,
+tt1984279,The Swan Princess Christmas,2012,Netflix,2026-12-09,RendaGeek,
 tt9052960,Laal Kaptaan,2019,Prime Video,2026-12-09,JustWatch,
 tt11358390,Renfield,2023,Universal+,2026-12-09,JustWatch,
 tt27375402,A Familia Craft em O Impostor,2021,Disney+,2026-12-10,JustWatch,
 tt8367184,The Wedding Year,2019,HBO Max,2026-12-10,JustWatch,Prime Video
 tt0025480,Mauvaise graine,1934,MUBI,2026-12-10,JustWatch=2026-12-10; MUBI dataset (kubi2021)=2026-12-12,
 tt5146068,Wszystkie nieprzespane noce,2016,MUBI,2026-12-10,JustWatch=2026-12-10; MUBI dataset (kubi2021)=2026-12-12,
+tt8028526,熊出没·变形记,2018,Netflix,2026-12-10,RendaGeek,
 tt9383042,Turma da Mônica em Cine Gibi 2,2005,Prime Video,2026-12-10,JustWatch,
 tt14807834,Turma da Mônica em Cine Gibi 3: Planos Infalíveis,2008,Prime Video,2026-12-10,JustWatch,
 tt14933810,Turma da Mônica em Cine Gibi 4: Meninos e Meninas,2009,Prime Video,2026-12-10,JustWatch,
@@ -247,9 +45,15 @@ tt21332590,Turma da Mônica em Cine Gibi 8: ...Tá Brincando,2015,Prime Video,20
 tt21332610,Turma da Mônica em Cine Gibi 9: Vamos Fazer de Conta,2016,Prime Video,2026-12-10,JustWatch,
 tt0418602,Turma da Mônica em Cine Gibi: O Filme,2004,Prime Video,2026-12-10,JustWatch,
 tt21348904,Turma da Mônica: Especial de Férias,2016,Prime Video,2026-12-10,JustWatch,
-tt6146586,John Wick: Chapter 3 - Parabellum,2019,Prime Video,2026-12-11,JustWatch,Netflix
+tt0085549,Flashdance,1983,Netflix,2026-12-11,RendaGeek,
+tt0377818,The Dukes of Hazzard,2005,Netflix,2026-12-11,RendaGeek,
+tt0317740,The Italian Job,2003,Netflix,2026-12-11,RendaGeek,
+tt0325710,The Last Samurai,2003,Netflix,2026-12-11,RendaGeek,Prime Video|HBO Max
+tt1294226,The Last Song,2010,Netflix,2026-12-11,RendaGeek,Disney+
+tt2358925,Unfinished Business,2015,Netflix,2026-12-11,RendaGeek,
+tt0120458,Virus,1999,Netflix,2026-12-11,RendaGeek,
+tt0365929,Whiteout,2009,Netflix,2026-12-11,RendaGeek,
 tt14403504,Last Breath,2025,Prime Video,2026-12-11,JustWatch,
-tt6146586,John Wick: Chapter 3 - Parabellum,2019,Telecine,2026-12-11,JustWatch,Netflix
 tt2267998,Gone Girl,2014,Universal+,2026-12-11,JustWatch,
 tt30988739,Black Bag,2025,Prime Video,2026-12-12,JustWatch,
 tt6673612,Dolittle,2020,Universal+,2026-12-12,JustWatch,Prime Video
@@ -259,33 +63,68 @@ tt9122672,Amarração do Amor,2021,Prime Video,2026-12-13,JustWatch,
 tt10633878,Lecciones para canallas,2022,Prime Video,2026-12-13,JustWatch,
 tt22751422,The Accidental Getaway Driver,2025,HBO Max,2026-12-14,JustWatch,
 tt15685360,You Gotta Believe,2024,HBO Max,2026-12-14,JustWatch,
+tt30796949,Villains in the Metropolis,2023,Netflix,2026-12-14,RendaGeek,
 tt0363473,Beyond the Sea,2004,Prime Video,2026-12-14,JustWatch,
 tt7527682,Out of Darkness,2024,Prime Video,2026-12-14,JustWatch,
 tt0094293,Wanted: Dead or Alive,1987,Prime Video,2026-12-14,JustWatch,
 tt10077544,La boda de Rosa,2020,Disney+,2026-12-15,JustWatch,
 tt18558306,Los delincuentes,2023,HBO Max,2026-12-15,JustWatch,MUBI
+tt28223926,Skincare,2024,Netflix,2026-12-15,RendaGeek,
+tt0050212,The Bridge on the River Kwai,1957,Netflix,2026-12-15,RendaGeek,
+tt27544281,The Good Half,2024,Netflix,2026-12-15,RendaGeek,
 tt1213641,First Man,2018,Prime Video,2026-12-15,JustWatch,
 tt10569922,बंटी और बबली २,2021,Prime Video,2026-12-15,JustWatch,
 tt12200256,Огонь,2020,Telecine,2026-12-15,JustWatch,Prime Video
+tt15337666,Thomas & Friends: Race for the Sodor Cup,2021,Netflix,2026-12-16,RendaGeek,
+tt1860353,Turbo,2013,Netflix,2026-12-16,RendaGeek,Prime Video
 ,Luccas Neto em: Perdidos na Noite de Natal,2018,Prime Video,2026-12-16,JustWatch,
 tt7144666,The Black Phone,2022,Universal+,2026-12-16,JustWatch,
 tt1121948,The Killer,2024,Universal+,2026-12-16,JustWatch,
 tt5862166,The Poison Rose,2019,HBO Max,2026-12-17,JustWatch,
+tt0181536,Finding Forrester,2000,Netflix,2026-12-17,RendaGeek,
+tt1230414,It's Complicated,2009,Netflix,2026-12-17,RendaGeek,
 tt4919268,Bad Boys: Ride or Die,2024,Prime Video,2026-12-17,JustWatch,
 tt15721088,High Heat,2022,Telecine,2026-12-17,JustWatch,
 tt8272064,Knock at the Cabin,2023,Universal+,2026-12-17,JustWatch,Telecine
 tt34671774,Rose Matafeo: On and On and On,2024,HBO Max,2026-12-18,JustWatch,
+tt2649554,Midnight Special,2016,Netflix,2026-12-18,RendaGeek,
+tt0477348,No Country for Old Men,2007,Netflix,2026-12-18,RendaGeek,
+tt5648036,S.M.A.R.T. Chase,2017,Netflix,2026-12-18,RendaGeek,
+tt6802308,The 15:17 to Paris,2018,Netflix,2026-12-18,RendaGeek,
+tt0770806,The Contractor,2007,Netflix,2026-12-18,RendaGeek,
+tt1524930,Vacation,2015,Netflix,2026-12-18,RendaGeek,HBO Max
+tt0816711,World War Z,2013,Netflix,2026-12-18,RendaGeek,Paramount+|Universal+
+tt0430357,Miami Vice,2006,Netflix,2026-12-19,RendaGeek,
+tt0395251,The Producers,2005,Netflix,2026-12-19,RendaGeek,
+tt0112431,Babe,1995,Netflix,2026-12-20,RendaGeek,
 tt2759338,दशहरा,2018,Prime Video,2026-12-20,JustWatch,
 tt28648037,Mikolo,2023,Prime Video,2026-12-21,JustWatch,
 tt16426418,Challengers,2024,Universal+,2026-12-21,JustWatch,
+tt16236048,Will You Marry?,2021,Netflix,2026-12-22,RendaGeek,
+tt10375624,Voicemails for Isabelle,2026,Netflix,2026-12-23,RendaGeek,
 tt11681730,O Melhor Verão das Nossas Vidas,2020,Prime Video,2026-12-23,JustWatch,
 tt1352393,Pequeno Segredo,2016,Prime Video,2026-12-23,JustWatch,
+tt3532216,American Made,2017,Netflix,2026-12-24,RendaGeek,Prime Video
 tt30253473,Materialists,2025,HBO Max,2026-12-25,JustWatch,
+tt0477347,Night at the Museum,2006,Netflix,2026-12-25,RendaGeek,Disney+
+tt1078912,Night at the Museum: Battle of the Smithsonian,2009,Netflix,2026-12-25,RendaGeek,Disney+
+tt2692250,Night at the Museum: Secret of the Tomb,2014,Netflix,2026-12-25,RendaGeek,Disney+
+tt6494418,Siberia,2018,Netflix,2026-12-25,RendaGeek,
+tt2085930,Starship Troopers: Invasion,2012,Netflix,2026-12-25,RendaGeek,
+tt5692390,Status Update,2018,Netflix,2026-12-25,RendaGeek,
+tt11385066,The App,2019,Netflix,2026-12-25,RendaGeek,
+tt10288566,Druk,2020,Netflix,2026-12-27,RendaGeek,
+tt0247444,Juwanna Mann,2002,Netflix,2026-12-27,RendaGeek,
+tt13757540,夏への扉 ―キミのいる未来へ―,2021,Netflix,2026-12-27,RendaGeek,
 tt22022784,My Dead Friend Zoe,2025,Prime Video,2026-12-27,JustWatch,
+tt6654210,Infinite,2021,Netflix,2026-12-28,RendaGeek,Universal+
 tt22890246,How to Have Sex,2023,HBO Max,2026-12-29,JustWatch,MUBI
 tt14407336,La bête,2024,MUBI,2026-12-29,JustWatch=2026-12-29; MUBI dataset (kubi2021)=2026-12-31,
+tt0162983,Hanging Up,2000,Netflix,2026-12-29,RendaGeek,
+tt1723808,Reagan,2024,Netflix,2026-12-29,RendaGeek,
+tt8637498,The Monkey King,2023,Netflix,2026-12-29,RendaGeek,
+tt4273292,زیر سایه,2016,Netflix,2026-12-29,RendaGeek,
 tt0469916,Hollow Man II,2006,Prime Video,2026-12-29,JustWatch,
-tt9598270,コードギアス 反逆のルルーシュⅡ 叛道,2018,HBO Max,2026-12-30,JustWatch,
 tt0050976,Det sjunde inseglet,1957,MUBI,2026-12-30,JustWatch=2026-12-30; MUBI dataset (kubi2021)=2027-01-01,
 tt0087344,Godzilla 1985,1985,MUBI,2026-12-30,JustWatch,
 tt4925292,Lady Bird,2017,MUBI,2026-12-30,JustWatch=2026-12-30; MUBI dataset (kubi2021)=2027-01-01,
@@ -316,125 +155,48 @@ tt2872724,Out of the Dark,2014,Prime Video,2026-12-30,JustWatch,
 tt2088869,Percentage,2013,Prime Video,2026-12-30,JustWatch,
 tt10375470,Supernova,2020,Prime Video,2026-12-30,JustWatch,
 tt33043898,Suspicion,2024,Prime Video,2026-12-30,JustWatch,
-tt1754656,The Little Prince,2015,Prime Video,2026-12-30,JustWatch,Netflix
+tt1754656,The Little Prince,2015,Prime Video,2026-12-30,JustWatch,Netflix|Telecine
 tt3562786,Uncaged,2016,Prime Video,2026-12-30,JustWatch,
 tt6952604,Аритмия,2017,Prime Video,2026-12-30,JustWatch,
 tt13033280,Белка и Стрелка: Карибская тайна,2020,Prime Video,2026-12-30,JustWatch,
 tt5084170,無限の住人,2017,Prime Video,2026-12-30,JustWatch,
 tt0096874,Back to the Future Part II,1989,Telecine,2026-12-30,JustWatch,
-tt2328678,The King's Daughter,2022,Telecine,2026-12-30,JustWatch,
 tt0120794,The Prince of Egypt,1998,Telecine,2026-12-30,JustWatch,
 tt6475714,Monster Hunter,2020,Universal+,2026-12-30,JustWatch,
 tt1155076,The Karate Kid,2010,Universal+,2026-12-30,JustWatch,Netflix|HBO Max
 tt1156398,Zombieland,2009,Universal+,2026-12-30,JustWatch,HBO Max
-tt27561913,1000% Me: Growing Up Mixed,2023,HBO Max,2026-12-31,JustWatch,
 tt0439547,2 Filhos de Francisco,2005,HBO Max,2026-12-31,JustWatch,Netflix
-tt0119631,A Match Made in Heaven,1997,HBO Max,2026-12-31,JustWatch,
 tt0088680,After Hours,1985,HBO Max,2026-12-31,JustWatch,
-tt14746834,After the Bite,2023,HBO Max,2026-12-31,JustWatch,
-tt6798422,Agnelli,2017,HBO Max,2026-12-31,JustWatch,
-tt28805537,aka Mr. Chow,2023,HBO Max,2026-12-31,JustWatch,
-tt20274588,Albert Brooks: Defending My Life,2023,HBO Max,2026-12-31,JustWatch,
-tt31727542,Alex Edelman: Just for Us,2024,HBO Max,2026-12-31,JustWatch,
-tt16377862,All That Breathes,2022,HBO Max,2026-12-31,JustWatch,
 tt0405676,All the King's Men,2006,HBO Max,2026-12-31,JustWatch,
-tt31868785,An American Bombing: The Road to April 19th,2024,HBO Max,2026-12-31,JustWatch,
 tt0305224,Anger Management,2003,HBO Max,2026-12-31,JustWatch,Netflix
-tt21335620,Atsuko Okatsuka: The Intruder,2022,HBO Max,2026-12-31,JustWatch,
 tt10365912,Becoming Led Zeppelin,2025,HBO Max,2026-12-31,JustWatch,
-tt26084136,Being Mary Tyler Moore,2023,HBO Max,2026-12-31,JustWatch,
-tt34491055,Bill Maher: Is Anyone Else Seeing This?,2025,HBO Max,2026-12-31,JustWatch,
 tt0118749,Boogie Nights,1997,HBO Max,2026-12-31,JustWatch,
-tt31189910,Brandy Hellville & the Cult of Fast Fashion,2024,HBO Max,2026-12-31,JustWatch,
-tt36242994,Brett Goldstein: The Second Best Night of Your Life,2025,HBO Max,2026-12-31,JustWatch,
-tt0354436,Broken Child,2000,HBO Max,2026-12-31,JustWatch,
-tt21929748,BS High,2023,HBO Max,2026-12-31,JustWatch,
 tt0318590,Cazuza: O Tempo Não Pára,2004,HBO Max,2026-12-31,JustWatch,Netflix
 tt0367594,Charlie and the Chocolate Factory,2005,HBO Max,2026-12-31,JustWatch,Netflix
 tt0033467,Citizen Kane,1941,HBO Max,2026-12-31,JustWatch,
 tt0075860,Close Encounters of the Third Kind,1977,HBO Max,2026-12-31,JustWatch,
-tt0115917,Co-ed Call Girl,1996,HBO Max,2026-12-31,JustWatch,
 tt0061512,Cool Hand Luke,1967,HBO Max,2026-12-31,JustWatch,
-tt3180090,Daniel,2023,HBO Max,2026-12-31,JustWatch,
-tt29491918,David Holmes: The Boy Who Lived,2023,HBO Max,2026-12-31,JustWatch,
-tt8634256,DC Super Hero Girls: Legends of Atlantis,2018,HBO Max,2026-12-31,JustWatch,
 tt1172049,Demolition,2016,HBO Max,2026-12-31,JustWatch,Netflix
-tt11817822,DMX: Don't Try to Understand,2021,HBO Max,2026-12-31,JustWatch,
-tt21046314,Donyale Luna: Supermodel,2023,HBO Max,2026-12-31,JustWatch,
-tt8510508,Elizabeth Taylor: The Lost Tapes,2024,HBO Max,2026-12-31,JustWatch,
-tt34965984,Enigma,2025,HBO Max,2026-12-31,JustWatch,
-tt0360556,Fahrenheit 451,2018,HBO Max,2026-12-31,JustWatch,
-tt32220386,Faye,2024,HBO Max,2026-12-31,JustWatch,
 tt0817177,Flipped,2010,HBO Max,2026-12-31,JustWatch,
-tt0329101,Freddy vs. Jason,2003,HBO Max,2026-12-31,JustWatch,
 tt0080761,Friday the 13th,1980,HBO Max,2026-12-31,JustWatch,
 tt1632708,Friends with Benefits,2011,HBO Max,2026-12-31,JustWatch,
-tt29794647,Gaga Chromatica Ball,2024,HBO Max,2026-12-31,JustWatch,
 tt2167202,Getaway,2013,HBO Max,2026-12-31,JustWatch,
-tt11331792,"Great Photo, Lovely Life",2023,HBO Max,2026-12-31,JustWatch,
 tt0167190,Hellboy,2004,HBO Max,2026-12-31,JustWatch,
 tt0498353,Hostel: Part II,2007,HBO Max,2026-12-31,JustWatch,
 tt0480249,I Am Legend,2007,HBO Max,2026-12-31,JustWatch,Prime Video
 tt0036027,I Walked with a Zombie,1943,HBO Max,2026-12-31,JustWatch,
 tt0116607,If These Walls Could Talk,1996,HBO Max,2026-12-31,JustWatch,
-tt14911244,Jagged,2021,HBO Max,2026-12-31,JustWatch,
-tt34581142,James Acaster: Hecklers Welcome,2024,HBO Max,2026-12-31,JustWatch,
-tt36437611,Jerrod Carmichael: Don't Be Gay,2025,HBO Max,2026-12-31,JustWatch,
 tt0373051,Journey to the Center of the Earth,2008,HBO Max,2026-12-31,JustWatch,Universal+
-tt15168124,Juice WRLD: Into the Abyss,2021,HBO Max,2026-12-31,JustWatch,
-tt0814187,"Lewis Black: Red, White & Screwed",2006,HBO Max,2026-12-31,JustWatch,
-tt10327518,Liberty: Mother of Exiles,2019,HBO Max,2026-12-31,JustWatch,
-tt2558550,Life According to Sam,2013,HBO Max,2026-12-31,JustWatch,
-tt15119154,Life of Crime: 1984-2020,2021,HBO Max,2026-12-31,JustWatch,
-tt0808348,Life Support,2007,HBO Max,2026-12-31,JustWatch,
-tt7441032,Like.Share.Follow.,2017,HBO Max,2026-12-31,JustWatch,
-tt11210886,Lil Rel Howery: Live in Crenshaw,2019,HBO Max,2026-12-31,JustWatch,
-tt11136006,Lindsey Vonn: The Final Season,2019,HBO Max,2026-12-31,JustWatch,
-tt15174040,Listening to Kenny G,2021,HBO Max,2026-12-31,JustWatch,
 tt0430304,Little Man,2006,HBO Max,2026-12-31,JustWatch,
 tt0185431,Little Nicky,2000,HBO Max,2026-12-31,JustWatch,
 tt2361317,Live by Night,2016,HBO Max,2026-12-31,JustWatch,
-tt0113684,Lock-Up: The Prisoners of Rikers Island,1994,HBO Max,2026-12-31,JustWatch,
-tt4552118,Looking: The Movie,2016,HBO Max,2026-12-31,JustWatch,
-tt2032489,Love Crimes Of Kabul,2011,HBO Max,2026-12-31,JustWatch,
-tt16442822,"Love to Love You, Donna Summer",2023,HBO Max,2026-12-31,JustWatch,
-tt0081080,Loving Couples,1980,HBO Max,2026-12-31,JustWatch,
-tt2475544,Manhunt: The Inside Story of the Hunt for Bin Laden,2013,HBO Max,2026-12-31,JustWatch,
-tt6047906,Marathon: The Patriots Day Bombing,2016,HBO Max,2026-12-31,JustWatch,
-tt26453369,Marc Maron: From Bleak to Dark,2023,HBO Max,2026-12-31,JustWatch,
-tt36048590,Marc Maron: Panicked,2025,HBO Max,2026-12-31,JustWatch,
-tt0390221,Maria Full of Grace,2004,HBO Max,2026-12-31,JustWatch,
 tt0380531,Maria: Mãe do Filho de Deus,2003,HBO Max,2026-12-31,JustWatch,Netflix
 tt0116996,Mars Attacks!,1996,HBO Max,2026-12-31,JustWatch,
-tt6847216,Meet the Donors: Does Money Talk?,2016,HBO Max,2026-12-31,JustWatch,
 tt28359825,Metal Monsters: The Righteous Redeemer,2023,HBO Max,2026-12-31,JustWatch,
-tt7655884,Meth Storm,2017,HBO Max,2026-12-31,JustWatch,
 tt1092016,Meu Nome não é Johnny,2008,HBO Max,2026-12-31,JustWatch,Netflix
-tt3009336,Mike Tyson: Undisputed Truth,2013,HBO Max,2026-12-31,JustWatch,
-tt0119679,Miss Evers' Boys,1997,HBO Max,2026-12-31,JustWatch,
-tt0117061,Mistrial,1996,HBO Max,2026-12-31,JustWatch,
-tt0104905,Mom and Dad Save the World,1992,HBO Max,2026-12-31,JustWatch,
-tt6442978,Mommy Dead and Dearest,2017,HBO Max,2026-12-31,JustWatch,
 tt0304415,Mona Lisa Smile,2003,HBO Max,2026-12-31,JustWatch,
-tt33600145,Money Electric: The Bitcoin Mystery,2024,HBO Max,2026-12-31,JustWatch,
 tt0385880,Monster House,2006,HBO Max,2026-12-31,JustWatch,
-tt9135318,Moonlight Sonata: Deafness in Three Movements,2019,HBO Max,2026-12-31,JustWatch,
-tt14257662,"MoviePass, MovieCrash",2024,HBO Max,2026-12-31,JustWatch,
-tt15721532,Mr. Saturday Night,2021,HBO Max,2026-12-31,JustWatch,
-tt2061756,Muhammad Ali's Greatest Fight,2013,HBO Max,2026-12-31,JustWatch,
-tt8906266,My Dad Wrote a Porno,2019,HBO Max,2026-12-31,JustWatch,
-tt10624458,My Favorite Shapes by Julio Torres,2019,HBO Max,2026-12-31,JustWatch,
-tt36464353,My Mom Jayne,2025,HBO Max,2026-12-31,JustWatch,
-tt9435952,Natalie Wood: What Remains Behind,2020,HBO Max,2026-12-31,JustWatch,
-tt6566768,Native Son,2019,HBO Max,2026-12-31,JustWatch,
-tt3042800,Nightingale,2014,HBO Max,2026-12-31,JustWatch,
-tt32149504,Nikki Glaser: Someday You'll Die,2024,HBO Max,2026-12-31,JustWatch,
 tt1186367,Ninja Assassin,2009,HBO Max,2026-12-31,JustWatch,
-tt3889036,Nixon by Nixon: In His Own Words,2014,HBO Max,2026-12-31,JustWatch,
-tt28798353,No Accident,2023,HBO Max,2026-12-31,JustWatch,
-tt1609145,No One Dies in Lily Dale,2011,HBO Max,2026-12-31,JustWatch,
-tt7722000,Notes from the Field,2018,HBO Max,2026-12-31,JustWatch,
-tt5275872,Nothing Left Unsaid: Gloria Vanderbilt & Anderson Cooper,2016,HBO Max,2026-12-31,JustWatch,
 tt0089767,Pale Rider,1985,HBO Max,2026-12-31,JustWatch,
 tt0100404,Presumed Innocent,1990,HBO Max,2026-12-31,JustWatch,
 tt2231461,Rampage,2018,HBO Max,2026-12-31,JustWatch,
@@ -442,35 +204,41 @@ tt0208092,Snatch,2000,HBO Max,2026-12-31,JustWatch,
 tt0098439,Tango & Cash,1989,HBO Max,2026-12-31,JustWatch,
 tt0289879,The Butterfly Effect,2004,HBO Max,2026-12-31,JustWatch,Netflix
 tt32276246,The Curse of the Necklace,2024,HBO Max,2026-12-31,JustWatch,
-tt0377818,The Dukes of Hazzard,2005,HBO Max,2026-12-31,JustWatch,Netflix
+tt0377818,The Dukes of Hazzard,2005,HBO Max,2026-12-31,JustWatch,
 tt0410297,The Lake House,2006,HBO Max,2026-12-31,JustWatch,Universal+
 tt0102266,The Last Boy Scout,1991,HBO Max,2026-12-31,JustWatch,
 tt0035015,The Magnificent Ambersons,1942,HBO Max,2026-12-31,JustWatch,
 tt0033870,The Maltese Falcon,1941,HBO Max,2026-12-31,JustWatch,
 tt0399327,The Man,2005,HBO Max,2026-12-31,JustWatch,
 tt0120746,The Mask of Zorro,1998,HBO Max,2026-12-31,JustWatch,
-tt7657972,The Newspaperman: The Life and Times of Ben Bradlee,2017,HBO Max,2026-12-31,JustWatch,
-tt1684226,The Normal Heart,2014,HBO Max,2026-12-31,JustWatch,
-tt0404802,The Notorious Bettie Page,2006,HBO Max,2026-12-31,JustWatch,
 tt0177971,The Perfect Storm,2000,HBO Max,2026-12-31,JustWatch,
 tt26685153,The Weeknd: Live at SoFi Stadium,2023,HBO Max,2026-12-31,JustWatch,
 tt33052578,Usher: Rendezvous in Paris,2024,HBO Max,2026-12-31,JustWatch,
 tt0120877,Vampires,1998,HBO Max,2026-12-31,JustWatch,
 tt1186373,Wonder Woman,2009,HBO Max,2026-12-31,JustWatch,
-tt15004156,"Woodstock 99: Peace, Love, and Rage",2021,HBO Max,2026-12-31,JustWatch,
 tt28131433,射雕英雄传：侠之大者,2025,HBO Max,2026-12-31,JustWatch,
 tt0113326,紅番區,1995,HBO Max,2026-12-31,JustWatch,
+tt5473706,Cómo cortar a tu patán,2017,Netflix,2026-12-31,RendaGeek,
+tt22028080,I'm Glad It's Christmas,2022,Netflix,2026-12-31,RendaGeek,
+tt0460485,KM 31: Kilometro 31,2006,Netflix,2026-12-31,RendaGeek,
+tt0123987,Madeline,1998,Netflix,2026-12-31,RendaGeek,
+tt2866676,Paraíso,2013,Netflix,2026-12-31,RendaGeek,
+tt0316396,Peter Pan,2003,Netflix,2026-12-31,RendaGeek,
 tt0085121,10 to Midnight,1983,Prime Video,2026-12-31,JustWatch,
+tt0050083,12 Angry Men,1957,Prime Video,2026-12-31,JustWatch,
 tt0439547,2 Filhos de Francisco,2005,Prime Video,2026-12-31,JustWatch,Netflix
+tt1232829,21 Jump Street,2012,Prime Video,2026-12-31,JustWatch,Paramount+
+tt2294449,22 Jump Street,2014,Prime Video,2026-12-31,JustWatch,
 tt0090567,52 Pick-Up,1986,Prime Video,2026-12-31,JustWatch,
 tt0087001,A Breed Apart,1984,Prime Video,2026-12-31,JustWatch,
+tt0075784,A Bridge Too Far,1977,Prime Video,2026-12-31,JustWatch,
 tt0116275,A Family Thing,1996,Prime Video,2026-12-31,JustWatch,
 tt0060438,A Funny Thing Happened on the Way to the Forum,1966,Prime Video,2026-12-31,JustWatch,
 tt0295289,A Guy Thing,2003,Prime Video,2026-12-31,JustWatch,
 tt0058586,A Shot in the Dark,1964,Prime Video,2026-12-31,JustWatch,
 tt0313911,Agent Cody Banks,2003,Prime Video,2026-12-31,JustWatch,
 tt0358349,Agent Cody Banks 2: Destination London,2004,Prime Video,2026-12-31,JustWatch,
-tt0099012,Alice,1990,Prime Video,2026-12-31,JustWatch,
+tt0099012,Alice,1991,Prime Video,2026-12-31,JustWatch,
 tt0115509,All Dogs Go to Heaven 2,1996,Prime Video,2026-12-31,JustWatch,
 tt0286261,All or Nothing,2002,Prime Video,2026-12-31,JustWatch,
 tt0088708,American Ninja,1985,Prime Video,2026-12-31,JustWatch,
@@ -478,7 +246,6 @@ tt0092548,American Ninja 2: The Confrontation,1987,Prime Video,2026-12-31,JustWa
 tt0096804,American Ninja 3: Blood Hunt,1989,Prime Video,2026-12-31,JustWatch,
 tt0118615,Anaconda,1997,Prime Video,2026-12-31,JustWatch,HBO Max
 tt0075686,Annie Hall,1977,Prime Video,2026-12-31,JustWatch,
-tt0218817,Antitrust,2001,Prime Video,2026-12-31,JustWatch,
 tt0077174,Are You in the House Alone?,1978,Prime Video,2026-12-31,JustWatch,
 tt1436568,Assassination Games,2011,Prime Video,2026-12-31,JustWatch,
 tt4966046,Awaken the Shadowman,2017,Prime Video,2026-12-31,JustWatch,
@@ -491,19 +258,28 @@ tt2125435,Beasts of the Southern Wild,2012,Prime Video,2026-12-31,JustWatch,
 tt10314450,Becky,2020,Prime Video,2026-12-31,JustWatch,
 tt0024870,Beggars in Ermine,1934,Prime Video,2026-12-31,JustWatch,
 tt5878194,Belong To Us,2018,Prime Video,2026-12-31,JustWatch,
+tt2638144,Ben-Hur,2016,Prime Video,2026-12-31,JustWatch,
 tt0053651,Beyond the Time Barrier,1960,Prime Video,2026-12-31,JustWatch,
+tt1086064,Bill & Ted Face the Music,2020,Prime Video,2026-12-31,JustWatch,
+tt0101452,Bill & Ted's Bogus Journey,1991,Prime Video,2026-12-31,JustWatch,
 tt0055798,Birdman of Alcatraz,1962,Prime Video,2026-12-31,JustWatch,
 tt0060174,Blood Bath,1966,Prime Video,2026-12-31,JustWatch,
+tt0092675,Bloodsport,1988,Prime Video,2026-12-31,JustWatch,
+tt0109303,Blown Away,1994,Prime Video,2026-12-31,JustWatch,
 tt0092684,Body Slam,1986,Prime Video,2026-12-31,JustWatch,
+tt1489887,Booksmart,2019,Prime Video,2026-12-31,JustWatch,
 tt3564806,"Boonie Bears, to the Rescue!",2014,Prime Video,2026-12-31,JustWatch,
 tt0029941,Boy of the Streets,1938,Prime Video,2026-12-31,JustWatch,
 tt0072735,Breakheart Pass,1975,Prime Video,2026-12-31,JustWatch,
 tt0087003,Broadway Danny Rose,1984,Prime Video,2026-12-31,JustWatch,
+tt0094812,Bull Durham,1988,Prime Video,2026-12-31,JustWatch,
 tt4513674,Café Society,2016,Prime Video,2026-12-31,JustWatch,
 tt0040210,Canon City,1948,Prime Video,2026-12-31,JustWatch,
 tt0074285,Carrie,1976,Prime Video,2026-12-31,JustWatch,
 tt1939659,Carrie,2013,Prime Video,2026-12-31,JustWatch,
 tt0319970,Carrie,2002,Prime Video,2026-12-31,JustWatch,
+tt0061452,Casino Royale,1967,Prime Video,2026-12-31,JustWatch,
+tt0381061,Casino Royale,2006,Prime Video,2026-12-31,JustWatch,
 tt0060218,Cast a Giant Shadow,1966,Prime Video,2026-12-31,JustWatch,
 tt0082145,Cattle Annie and Little Britches,1981,Prime Video,2026-12-31,JustWatch,
 tt0109447,Clifford,1994,Prime Video,2026-12-31,JustWatch,
@@ -512,40 +288,58 @@ tt6343314,Creed II,2018,Prime Video,2026-12-31,JustWatch,Universal+
 tt11145118,Creed III,2023,Prime Video,2026-12-31,JustWatch,Universal+
 tt0094923,Crusoe,1989,Prime Video,2026-12-31,JustWatch,
 tt0085384,Curse of the Pink Panther,1983,Prime Video,2026-12-31,JustWatch,
+tt12889404,Cyrano,2022,Prime Video,2026-12-31,JustWatch,
 tt0352277,De-Lovely,2004,Prime Video,2026-12-31,JustWatch,
 tt0099385,Death Warrant,1990,Prime Video,2026-12-31,JustWatch,
 tt0094981,Defense Play,1988,Prime Video,2026-12-31,JustWatch,
 tt0099399,Delta Force 2: The Colombian Connection,1990,Prime Video,2026-12-31,JustWatch,
 tt0099409,Desperate Hours,1990,Prime Video,2026-12-31,JustWatch,
+tt0066995,Diamonds Are Forever,1971,Prime Video,2026-12-31,JustWatch,
+tt0246460,Die Another Day,2002,Prime Video,2026-12-31,JustWatch,
 tt0217363,Dirty Pictures,2000,Prime Video,2026-12-31,JustWatch,
+tt2229499,Don Jon,2013,Prime Video,2026-12-31,JustWatch,
 tt6246322,Don't Breathe 2,2021,Prime Video,2026-12-31,JustWatch,
+tt0101764,Double Impact,1991,Prime Video,2026-12-31,JustWatch,
 tt0119013,Double Team,1997,Prime Video,2026-12-31,JustWatch,
+tt0055928,Dr. No,1962,Prime Video,2026-12-31,JustWatch,
 tt0095082,Eight Men Out,1988,Prime Video,2026-12-31,JustWatch,
 tt2316411,Enemy,2014,Prime Video,2026-12-31,JustWatch,
 tt0068555,Everything You Always Wanted to Know About Sex *But Were Afraid to Ask,1972,Prime Video,2026-12-31,JustWatch,
 tt0089118,F/X,1986,Prime Video,2026-12-31,JustWatch,
 tt0101846,F/X2,1991,Prime Video,2026-12-31,JustWatch,
 tt1016075,Fame,2009,Prime Video,2026-12-31,JustWatch,
+tt0089153,Flesh + Blood,1985,Prime Video,2026-12-31,JustWatch,
+tt0082398,For Your Eyes Only,1981,Prime Video,2026-12-31,JustWatch,
 tt0051627,Fort Bowie,1958,Prime Video,2026-12-31,JustWatch,
 tt0048090,Fort Yuma,1955,Prime Video,2026-12-31,JustWatch,
+tt0109831,Four Weddings and a Funeral,1994,Prime Video,2026-12-31,JustWatch,
 tt8948208,Foxtrot Six,2019,Prime Video,2026-12-31,JustWatch,
 tt0113117,French Kiss,1995,Prime Video,2026-12-31,JustWatch,
+tt0068615,Frogs,1972,Prime Video,2026-12-31,JustWatch,
+tt0091083,From Beyond,1986,Prime Video,2026-12-31,JustWatch,
+tt0057076,From Russia with Love,1963,Prime Video,2026-12-31,JustWatch,
 tt0118900,Gang Related,1997,Prime Video,2026-12-31,JustWatch,
 tt0074564,Gator,1976,Prime Video,2026-12-31,JustWatch,
 tt0070093,Gawain and the Green Knight,1973,Prime Video,2026-12-31,JustWatch,
 tt0113161,Get Shorty,1995,Prime Video,2026-12-31,JustWatch,
 tt4960764,Go North,2017,Prime Video,2026-12-31,JustWatch,
+tt0113189,GoldenEye,1995,Prime Video,2026-12-31,JustWatch,
+tt0058150,Goldfinger,1964,Prime Video,2026-12-31,JustWatch,
 tt0079227,Good Guys Wear Black,1978,Prime Video,2026-12-31,JustWatch,
 tt0095241,Gor,1987,Prime Video,2026-12-31,JustWatch,
 tt0085615,Gorky Park,1983,Prime Video,2026-12-31,JustWatch,
 tt0087372,Guerra sucia,1984,Prime Video,2026-12-31,JustWatch,
+tt0113243,Hackers,1995,Prime Video,2026-12-31,JustWatch,
 tt0061747,Hang 'em High,1968,Prime Video,2026-12-31,JustWatch,
 tt0091167,Hannah and Her Sisters,1986,Prime Video,2026-12-31,JustWatch,
+tt1428538,Hansel & Gretel: Witch Hunters,2013,Prime Video,2026-12-31,JustWatch,
 tt0260949,Hendrix,2000,Prime Video,2026-12-31,JustWatch,
 tt0095296,Hero and the Terror,1988,Prime Video,2026-12-31,JustWatch,
 tt0104438,Honeymoon in Vegas,1992,Prime Video,2026-12-31,JustWatch,
+tt0091217,Hoosiers,1986,Prime Video,2026-12-31,JustWatch,
 tt1231587,Hot Tub Time Machine,2010,Prime Video,2026-12-31,JustWatch,
 tt2637294,Hot Tub Time Machine 2,2015,Prime Video,2026-12-31,JustWatch,
+tt13648228,How It Ends,2021,Prime Video,2026-12-31,JustWatch,
 tt1646971,How to Train Your Dragon 2,2014,Prime Video,2026-12-31,JustWatch,Netflix|Telecine
 tt0080904,Humanoids from the Deep,1980,Prime Video,2026-12-31,JustWatch,
 tt0095348,I'm Gonna Git You Sucka,1988,Prime Video,2026-12-31,JustWatch,
@@ -555,48 +349,70 @@ tt0063135,Inspector Clouseau,1968,Prime Video,2026-12-31,JustWatch,
 tt0077742,Interiors,1978,Prime Video,2026-12-31,JustWatch,
 tt0091276,Invaders from Mars,1986,Prime Video,2026-12-31,JustWatch,
 tt0070222,Invasion of the Bee Girls,1973,Prime Video,2026-12-31,JustWatch,
+tt0077745,Invasion of the Body Snatchers,1978,Prime Video,2026-12-31,JustWatch,
+tt0089348,Invasion U.S.A.,1985,Prime Video,2026-12-31,JustWatch,
 tt0057187,Irma la Douce,1963,Prime Video,2026-12-31,JustWatch,
 tt2181853,"It's Christmas, Carol!",2012,Prime Video,2026-12-31,JustWatch,
 tt11908982,Jakob's Wife,2021,Prime Video,2026-12-31,JustWatch,
 tt0095409,Johnny Be Good,1988,Prime Video,2026-12-31,JustWatch,
 tt0044789,Kansas City Confidential,1952,Prime Video,2026-12-31,JustWatch,
 tt0082622,Knightriders,1981,Prime Video,2026-12-31,JustWatch,
+tt0077288,La Cage aux folles,1978,Prime Video,2026-12-31,JustWatch,
 tt0095484,Lady in White,1988,Prime Video,2026-12-31,JustWatch,
 tt10384944,Lassie: Eine Abenteurliche Reise,2020,Prime Video,2026-12-31,JustWatch,Telecine
+tt0097742,Licence to Kill,1989,Prime Video,2026-12-31,JustWatch,
 tt0057251,Lilies of the Field,1963,Prime Video,2026-12-31,JustWatch,
+tt0070328,Live and Let Die,1973,Prime Video,2026-12-31,JustWatch,
 tt0113690,Lord of Illusions,1995,Prime Video,2026-12-31,JustWatch,
 tt0206113,Madison,2005,Prime Video,2026-12-31,JustWatch,
+tt1915581,Magic Mike,2012,Prime Video,2026-12-31,JustWatch,
+tt0107497,Malice,1993,Prime Video,2026-12-31,JustWatch,
 tt0093483,Malone,1987,Prime Video,2026-12-31,JustWatch,
 tt0051899,Man of the West,1958,Prime Video,2026-12-31,JustWatch,
+tt0093507,Masters of the Universe,1987,Prime Video,2026-12-31,JustWatch,
 tt0117011,Maximum Risk,1996,Prime Video,2026-12-31,JustWatch,
 tt6218440,Maya Dardel,2017,Prime Video,2026-12-31,JustWatch,
 tt0100130,Megaville,1992,Prime Video,2026-12-31,JustWatch,
 tt0100140,Mermaids,1990,Prime Video,2026-12-31,JustWatch,
 tt1092016,Meu Nome não é Johnny,2008,Prime Video,2026-12-31,JustWatch,Netflix
+tt0064665,Midnight Cowboy,1969,Prime Video,2026-12-31,JustWatch,
+tt0100157,Misery,1990,Prime Video,2026-12-31,JustWatch,
 tt0049513,Moby Dick,1956,Prime Video,2026-12-31,JustWatch,
 tt0113851,Moonlight and Valentino,1995,Prime Video,2026-12-31,JustWatch,
+tt0079574,Moonraker,1979,Prime Video,2026-12-31,JustWatch,
 tt0093565,Moonstruck,1987,Prime Video,2026-12-31,JustWatch,
 tt0091575,Murphy's Law,1986,Prime Video,2026-12-31,JustWatch,
 tt2291540,My Friend Dahmer,2017,Prime Video,2026-12-31,JustWatch,
 tt0865559,My Life in Ruins,2009,Prime Video,2026-12-31,JustWatch,
+tt0086006,Never Say Never Again,1983,Prime Video,2026-12-31,JustWatch,
 tt0082806,New Year's Evil,1980,Prime Video,2026-12-31,JustWatch,
 tt0309912,Nicholas Nickleby,2002,Prime Video,2026-12-31,JustWatch,
+tt2382320,No Time to Die,2021,Prime Video,2026-12-31,JustWatch,
 tt0102555,Not Without My Daughter,1991,Prime Video,2026-12-31,JustWatch,
 tt0107711,Nowhere to Run,1993,Prime Video,2026-12-31,JustWatch,Netflix
 tt4117326,O Rastro,2017,Prime Video,2026-12-31,JustWatch,
+tt0086034,Octopussy,1983,Prime Video,2026-12-31,JustWatch,
 tt0105046,Of Mice and Men,1992,Prime Video,2026-12-31,JustWatch,
+tt0064757,On Her Majesty's Secret Service,1969,Prime Video,2026-12-31,JustWatch,
+tt0089730,Once Bitten,1985,Prime Video,2026-12-31,JustWatch,
+tt0313443,Out of Time,2003,Prime Video,2026-12-31,JustWatch,
 tt0047323,Overland Pacific,1954,Prime Video,2026-12-31,JustWatch,
+tt1076252,Picture This,2008,Prime Video,2026-12-31,JustWatch,
 tt11003218,Pig,2021,Prime Video,2026-12-31,JustWatch,
 tt13419036,Piktųjų karta,2022,Prime Video,2026-12-31,JustWatch,
+tt0091763,Platoon,1986,Prime Video,2026-12-31,JustWatch,
 tt0095877,Platoon Leader,1988,Prime Video,2026-12-31,JustWatch,
 tt0187559,Playing Mona Lisa,2000,Prime Video,2026-12-31,JustWatch,
 tt0053183,Pork Chop Hill,1959,Prime Video,2026-12-31,JustWatch,
 tt0098115,Prancer,1989,Prime Video,2026-12-31,JustWatch,
+tt0830515,Quantum of Solace,2008,Prime Video,2026-12-31,JustWatch,
 tt0093818,Radio Days,1987,Prime Video,2026-12-31,JustWatch,
+tt0040724,Red River,1948,Prime Video,2026-12-31,JustWatch,
 tt9072352,Relic,2020,Prime Video,2026-12-31,JustWatch,
 tt0078163,Revenge of the Pink Panther,1978,Prime Video,2026-12-31,JustWatch,
 tt0100486,Reversal of Fortune,1990,Prime Video,2026-12-31,JustWatch,
 tt0355954,Riding the Bullet,2004,Prime Video,2026-12-31,JustWatch,
+tt0114287,Rob Roy,1995,Prime Video,2026-12-31,JustWatch,
 tt0102800,Robot Jox,1990,Prime Video,2026-12-31,JustWatch,
 tt0075148,Rocky,1976,Prime Video,2026-12-31,JustWatch,
 tt0479143,Rocky Balboa,2006,Prime Video,2026-12-31,JustWatch,Universal+
@@ -605,13 +421,16 @@ tt0084602,Rocky III,1982,Prime Video,2026-12-31,JustWatch,
 tt0089927,Rocky IV,1985,Prime Video,2026-12-31,JustWatch,
 tt0100507,Rocky V,1990,Prime Video,2026-12-31,JustWatch,
 tt0076637,Rolling Thunder,1977,Prime Video,2026-12-31,JustWatch,
+tt0089941,Runaway Train,1985,Prime Video,2026-12-31,JustWatch,
 tt0086232,Sahara,1983,Prime Video,2026-12-31,JustWatch,
 tt0050933,Sayonara,1957,Prime Video,2026-12-31,JustWatch,
 tt0458471,Second in Command,2006,Prime Video,2026-12-31,JustWatch,
 tt0090009,She,1984,Prime Video,2026-12-31,JustWatch,
 tt0098309,She-Devil,1989,Prime Video,2026-12-31,JustWatch,
+tt0458481,Sin City: A Dame to Kill For,2014,Prime Video,2026-12-31,JustWatch,
 tt0047501,Sitting Bull,1954,Prime Video,2026-12-31,JustWatch,
 tt0108149,Six Degrees of Separation,1993,Prime Video,2026-12-31,JustWatch,
+tt1074638,Skyfall,2012,Prime Video,2026-12-31,JustWatch,
 tt0093999,Snow White,1987,Prime Video,2026-12-31,JustWatch,
 tt0091981,Solarbabies,1986,Prime Video,2026-12-31,JustWatch,
 tt0053291,Some Like It Hot,1959,Prime Video,2026-12-31,JustWatch,
@@ -626,15 +445,21 @@ tt0114508,Species,1995,Prime Video,2026-12-31,JustWatch,
 tt0120841,Species II,1998,Prime Video,2026-12-31,JustWatch,
 tt0410650,Species III,2004,Prime Video,2026-12-31,JustWatch,
 tt0844894,Species: The Awakening,2007,Prime Video,2026-12-31,JustWatch,
+tt2379713,Spectre,2015,Prime Video,2026-12-31,JustWatch,
+tt0111282,Stargate,1994,Prime Video,2026-12-31,JustWatch,
+tt37161637,Stargate Origins: Catherine,2018,Prime Video,2026-12-31,JustWatch,
 tt0063655,Submarine X-1,1968,Prime Video,2026-12-31,JustWatch,
 tt0134983,Supernova,2000,Prime Video,2026-12-31,JustWatch,
 tt0084750,Sword of the Valiant: The Legend of Sir Gawain and the Green Knight,1984,Prime Video,2026-12-31,JustWatch,
 tt0114614,Tank Girl,1995,Prime Video,2026-12-31,JustWatch,
 tt0098453,Teen Witch,1989,Prime Video,2026-12-31,JustWatch,
 tt0053341,Ten Seconds to Hell,1959,Prime Video,2026-12-31,JustWatch,
+tt0109045,"The Adventures of Priscilla, Queen of the Desert",1994,Prime Video,2026-12-31,JustWatch,
+tt0053604,The Apartment,1960,Prime Video,2026-12-31,JustWatch,
 tt0080380,The Apple,1980,Prime Video,2026-12-31,JustWatch,
 tt0046754,The Barefoot Contessa,1954,Prime Video,2026-12-31,JustWatch,
 tt0092632,The Believers,1987,Prime Video,2026-12-31,JustWatch,
+tt0115685,The Birdcage,1996,Prime Video,2026-12-31,JustWatch,
 tt0049013,The Black Sleep,1956,Prime Video,2026-12-31,JustWatch,
 tt0086993,The Bounty,1984,Prime Video,2026-12-31,JustWatch,
 tt2391073,The Broken Shore,2013,Prime Video,2026-12-31,JustWatch,
@@ -644,7 +469,6 @@ tt0094869,The Chocolate War,1988,Prime Video,2026-12-31,JustWatch,
 tt0088931,The Coca-Cola Kid,1985,Prime Video,2026-12-31,JustWatch,
 tt0094910,The Couch Trip,1988,Prime Video,2026-12-31,JustWatch,
 tt0106664,The Dark Half,1993,Prime Video,2026-12-31,JustWatch,
-tt0051525,The Defiant Ones,1958,Prime Video,2026-12-31,JustWatch,
 tt0090927,The Delta Force,1986,Prime Video,2026-12-31,JustWatch,
 tt0112886,The Donor,1995,Prime Video,2026-12-31,JustWatch,
 tt0089060,The Dungeonmaster,1984,Prime Video,2026-12-31,JustWatch,
@@ -656,12 +480,15 @@ tt0435653,The Gravedancers,2006,Prime Video,2026-12-31,JustWatch,
 tt0059250,The Hallelujah Trail,1965,Prime Video,2026-12-31,JustWatch,
 tt0462329,The Hard Corps,2005,Prime Video,2026-12-31,JustWatch,Netflix
 tt0089265,The Heavenly Kid,1985,Prime Video,2026-12-31,JustWatch,
-tt0903624,The Hobbit: An Unexpected Journey,2012,Prime Video,2026-12-31,JustWatch,
-tt2310332,The Hobbit: The Battle of the Five Armies,2014,Prime Video,2026-12-31,JustWatch,
-tt1170358,The Hobbit: The Desolation of Smaug,2013,Prime Video,2026-12-31,JustWatch,
+tt0903624,The Hobbit: An Unexpected Journey,2012,Prime Video,2026-12-31,JustWatch,Universal+
+tt2310332,The Hobbit: The Battle of the Five Armies,2014,Prime Video,2026-12-31,JustWatch,Universal+
+tt1170358,The Hobbit: The Desolation of Smaug,2013,Prime Video,2026-12-31,JustWatch,Universal+
 tt0102101,The Immortalizer,1990,Prime Video,2026-12-31,JustWatch,
 tt0050547,The Iron Sheriff,1957,Prime Video,2026-12-31,JustWatch,
 tt0048248,The Kentuckian,1955,Prime Video,2026-12-31,JustWatch,
+tt0093428,The Living Daylights,1987,Prime Video,2026-12-31,JustWatch,
+tt0120744,The Man in the Iron Mask,1998,Prime Video,2026-12-31,JustWatch,
+tt0071807,The Man with the Golden Gun,1974,Prime Video,2026-12-31,JustWatch,
 tt0056218,The Manchurian Candidate,1962,Prime Video,2026-12-31,JustWatch,
 tt0056241,The Miracle Worker,1962,Prime Video,2026-12-31,JustWatch,
 tt0055184,The Misfits,1961,Prime Video,2026-12-31,JustWatch,
@@ -680,24 +507,32 @@ tt0089907,The Return of the Living Dead,1985,Prime Video,2026-12-31,JustWatch,
 tt0072081,The Return of the Pink Panther,1975,Prime Video,2026-12-31,JustWatch,
 tt0099701,The Rift,1990,Prime Video,2026-12-31,JustWatch,
 tt0100530,The Russia House,1990,Prime Video,2026-12-31,JustWatch,
+tt0084649,The Secret of NIMH,1982,Prime Video,2026-12-31,JustWatch,
 tt0827521,The Shepherd: Border Patrol,2008,Prime Video,2026-12-31,JustWatch,
 tt0098328,The Siege of Firebase Gloria,1989,Prime Video,2026-12-31,JustWatch,
 tt2910814,The Signal,2014,Prime Video,2026-12-31,JustWatch,
-tt2017020,The Smurfs 2,2013,Prime Video,2026-12-31,JustWatch,HBO Max
+tt2017020,The Smurfs 2,2013,Prime Video,2026-12-31,JustWatch,Netflix|HBO Max
 tt4669278,The Sound,2017,Prime Video,2026-12-31,JustWatch,
 tt0076747,The Spell,1977,Prime Video,2026-12-31,JustWatch,
+tt0076752,The Spy Who Loved Me,1977,Prime Video,2026-12-31,JustWatch,
 tt0072251,The Taking of Pelham One Two Three,1974,Prime Video,2026-12-31,JustWatch,
+tt0092076,The Texas Chainsaw Massacre Part 2,1986,Prime Video,2026-12-31,JustWatch,
 tt0052365,The Vikings,1958,Prime Video,2026-12-31,JustWatch,
+tt1606389,The Vow,2012,Prime Video,2026-12-31,JustWatch,
 tt11140488,The Wolf of Snow Hollow,2020,Prime Video,2026-12-31,JustWatch,
+tt0143145,The World Is Not Enough,1999,Prime Video,2026-12-31,JustWatch,
 tt8305806,The Wretched,2019,Prime Video,2026-12-31,JustWatch,
 tt2333804,The Zero Theorem,2013,Prime Video,2026-12-31,JustWatch,
 tt0094142,Throw Momma from the Train,1987,Prime Video,2026-12-31,JustWatch,
 tt0052293,Thunder Road,1958,Prime Video,2026-12-31,JustWatch,
+tt0059800,Thunderball,1965,Prime Video,2026-12-31,JustWatch,
 tt0072288,Thunderbolt and Lightfoot,1974,Prime Video,2026-12-31,JustWatch,
 tt0094154,Timestalkers,1987,Prime Video,2026-12-31,JustWatch,
 tt0224267,Tom Sawyer,2000,Prime Video,2026-12-31,JustWatch,
+tt0120347,Tomorrow Never Dies,1997,Prime Video,2026-12-31,JustWatch,
 tt0084814,Trail of the Pink Panther,1982,Prime Video,2026-12-31,JustWatch,
 tt13382698,Trigger Point,2021,Prime Video,2026-12-31,JustWatch,
+tt0092115,Troll,1986,Prime Video,2026-12-31,JustWatch,
 tt0051111,Trooper Hook,1957,Prime Video,2026-12-31,JustWatch,
 tt0114736,True Crime,1995,Prime Video,2026-12-31,JustWatch,
 tt0448166,Two Weeks,2006,Prime Video,2026-12-31,JustWatch,
@@ -712,23 +547,25 @@ tt0096393,Viper,1988,Prime Video,2026-12-31,JustWatch,
 tt0056675,War Hunt,1962,Prime Video,2026-12-31,JustWatch,
 tt0086567,WarGames,1983,Prime Video,2026-12-31,JustWatch,
 tt0865957,WarGames: The Dead Code,2008,Prime Video,2026-12-31,JustWatch,
+tt0055614,West Side Story,1961,Prime Video,2026-12-31,JustWatch,
 tt0059903,What's New Pussycat?,1965,Prime Video,2026-12-31,JustWatch,
 tt0114938,Wild Bill,1995,Prime Video,2026-12-31,JustWatch,
 tt0094325,Wild Thing,1987,Prime Video,2026-12-31,JustWatch,
 tt0100940,Windprints,1990,Prime Video,2026-12-31,JustWatch,
 tt0057693,X: The Man with the X-Ray Eyes,1963,Prime Video,2026-12-31,JustWatch,
 tt0090350,Year of the Dragon,1985,Prime Video,2026-12-31,JustWatch,
+tt0062512,You Only Live Twice,1967,Prime Video,2026-12-31,JustWatch,
 tt0065230,Young Billy Young,1969,Prime Video,2026-12-31,JustWatch,
 tt10621032,ルパン三世 THE FIRST,2019,Prime Video,2026-12-31,JustWatch,
 tt5471154,熊出沒之熊心歸來,2016,Prime Video,2026-12-31,JustWatch,
 tt10250750,熊出没·原始时代,2019,Prime Video,2026-12-31,JustWatch,
-tt8028526,熊出没·变形记,2018,Prime Video,2026-12-31,JustWatch,Netflix
+tt8028526,熊出没·变形记,2018,Prime Video,2026-12-31,JustWatch,
 tt6857250,熊出没·奇幻空间,2017,Prime Video,2026-12-31,JustWatch,
 tt11654032,熊出没·狂野大陆,2021,Prime Video,2026-12-31,JustWatch,
 tt2943974,熊出没之过年,2013,Prime Video,2026-12-31,JustWatch,
 tt0343135,Along Came Polly,2004,Telecine,2026-12-31,JustWatch,
 tt0120587,Antz,1998,Telecine,2026-12-31,JustWatch,
-tt0112431,Babe,1995,Telecine,2026-12-31,JustWatch,Netflix
+tt0112431,Babe,1995,Telecine,2026-12-31,JustWatch,
 tt0120595,Babe: Pig in the City,1998,Telecine,2026-12-31,JustWatch,
 tt0088763,Back to the Future,1985,Telecine,2026-12-31,JustWatch,
 tt0099088,Back to the Future Part III,1990,Telecine,2026-12-31,JustWatch,
@@ -745,7 +582,7 @@ tt0112642,Casper,1995,Telecine,2026-12-31,JustWatch,
 tt1489889,Central Intelligence,2016,Telecine,2026-12-31,JustWatch,
 tt0120630,Chicken Run,2000,Telecine,2026-12-31,JustWatch,
 tt0104070,Death Becomes Her,1992,Telecine,2026-12-31,JustWatch,
-tt0452608,Death Race,2008,Telecine,2026-12-31,JustWatch,Prime Video
+tt0452608,Death Race,2008,Telecine,2026-12-31,JustWatch,
 tt6673612,Dolittle,2020,Telecine,2026-12-31,JustWatch,Prime Video
 tt0021814,Dracula,1931,Telecine,2026-12-31,JustWatch,
 tt0083866,E.T. the Extra-Terrestrial,1982,Telecine,2026-12-31,JustWatch,
@@ -753,7 +590,7 @@ tt0127536,Elizabeth,1998,Telecine,2026-12-31,JustWatch,
 tt9214832,Emma.,2020,Telecine,2026-12-31,JustWatch,
 tt0338013,Eternal Sunshine of the Spotless Mind,2004,Telecine,2026-12-31,JustWatch,
 tt0424095,Flushed Away,2006,Telecine,2026-12-31,JustWatch,
-tt5052448,Get Out,2017,Telecine,2026-12-31,JustWatch,Prime Video
+tt5052448,Get Out,2017,Telecine,2026-12-31,JustWatch,
 tt1502407,Halloween,2018,Telecine,2026-12-31,JustWatch,Netflix
 tt10665342,Halloween Ends,2022,Telecine,2026-12-31,JustWatch,
 tt10665338,Halloween Kills,2021,Telecine,2026-12-31,JustWatch,Netflix
@@ -765,7 +602,7 @@ tt0322589,Honey,2003,Telecine,2026-12-31,JustWatch,
 tt0170016,How the Grinch Stole Christmas,2000,Telecine,2026-12-31,JustWatch,Netflix|Prime Video
 tt0762107,I Now Pronounce You Chuck & Larry,2007,Telecine,2026-12-31,JustWatch,
 tt2024432,Identity Thief,2013,Telecine,2026-12-31,JustWatch,
-tt0361748,Inglourious Basterds,2009,Telecine,2026-12-31,JustWatch,Prime Video|Universal+
+tt0361748,Inglourious Basterds,2009,Telecine,2026-12-31,JustWatch,Prime Video
 tt0073195,Jaws,1975,Telecine,2026-12-31,JustWatch,
 tt0068768,Joe Kidd,1972,Telecine,2026-12-31,JustWatch,
 tt1634122,Johnny English Reborn,2011,Telecine,2026-12-31,JustWatch,
@@ -790,7 +627,7 @@ tt1415283,Nanny McPhee and the Big Bang,2010,Telecine,2026-12-31,JustWatch,
 tt0125439,Notting Hill,1999,Telecine,2026-12-31,JustWatch,Prime Video
 tt0144528,Nutty Professor II: The Klumps,2000,Telecine,2026-12-31,JustWatch,Netflix
 tt13866660,O Clube das Mulheres de Negócios,2024,Telecine,2026-12-31,JustWatch,
-tt1483013,Oblivion,2013,Telecine,2026-12-31,JustWatch,Prime Video
+tt1483013,Oblivion,2013,Telecine,2026-12-31,JustWatch,Netflix|Prime Video
 tt10954652,Old,2021,Telecine,2026-12-31,JustWatch,Prime Video
 tt1911658,Penguins of Madagascar,2014,Telecine,2026-12-31,JustWatch,
 tt1981677,Pitch Perfect,2012,Telecine,2026-12-31,JustWatch,
@@ -804,12 +641,12 @@ tt11084896,Spirit Untamed,2021,Telecine,2026-12-31,JustWatch,Prime Video
 tt0166813,Spirit: Stallion of the Cimarron,2002,Telecine,2026-12-31,JustWatch,
 tt8115900,The Bad Guys,2022,Telecine,2026-12-31,JustWatch,Universal+
 tt7144666,The Black Phone,2022,Telecine,2026-12-31,JustWatch,
-tt2702724,The Boss,2016,Telecine,2026-12-31,JustWatch,Netflix
+tt2702724,The Boss,2016,Telecine,2026-12-31,JustWatch,
 tt0088847,The Breakfast Club,1985,Telecine,2026-12-31,JustWatch,
 tt0296572,The Chronicles of Riddick,2004,Telecine,2026-12-31,JustWatch,
 tt0109813,The Flintstones,1994,Telecine,2026-12-31,JustWatch,
 tt2034800,The Great Wall,2016,Telecine,2026-12-31,JustWatch,
-tt2709692,The Grinch,2018,Telecine,2026-12-31,JustWatch,Prime Video
+tt2709692,The Grinch,2018,Telecine,2026-12-31,JustWatch,Netflix|Prime Video
 tt0110366,The Little Rascals,1994,Telecine,2026-12-31,JustWatch,
 tt1482459,The Lorax,2012,Telecine,2026-12-31,JustWatch,Prime Video
 tt2345759,The Mummy,2017,Telecine,2026-12-31,JustWatch,Netflix|Prime Video|Universal+
@@ -818,8 +655,8 @@ tt0138749,The Road to El Dorado,2000,Telecine,2026-12-31,JustWatch,
 tt3733774,The Trust,2016,Telecine,2026-12-31,JustWatch,
 tt0062472,The War Wagon,1967,Telecine,2026-12-31,JustWatch,
 tt14109724,Ticket to Paradise,2022,Telecine,2026-12-31,JustWatch,
-tt0471042,Tower Heist,2011,Telecine,2026-12-31,JustWatch,
-tt1860353,Turbo,2013,Telecine,2026-12-31,JustWatch,Netflix|Prime Video
+tt0471042,Tower Heist,2011,Telecine,2026-12-31,JustWatch,Netflix
+tt1860353,Turbo,2013,Telecine,2026-12-31,JustWatch,Prime Video
 tt6857112,Us,2019,Telecine,2026-12-31,JustWatch,Prime Video
 tt4694404,Vai Que Cola: O Filme,2015,Telecine,2026-12-31,JustWatch,
 tt0338526,Van Helsing,2004,Telecine,2026-12-31,JustWatch,Prime Video
@@ -831,8 +668,8 @@ tt0093629,A Nightmare on Elm Street 3: Dream Warriors,1987,Universal+,2026-12-31
 tt0095742,A Nightmare on Elm Street 4: The Dream Master,1988,Universal+,2026-12-31,JustWatch,
 tt0089686,A Nightmare on Elm Street Part 2: Freddy's Revenge,1985,Universal+,2026-12-31,JustWatch,
 tt0097981,A Nightmare on Elm Street: The Dream Child,1989,Universal+,2026-12-31,JustWatch,
-tt7040874,A Simple Favor,2018,Universal+,2026-12-31,JustWatch,Netflix
-tt2935510,Ad Astra,2019,Universal+,2026-12-31,JustWatch,Paramount+
+tt7040874,A Simple Favor,2018,Universal+,2026-12-31,JustWatch,
+tt2935510,Ad Astra,2019,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+
 tt0952640,Alvin and the Chipmunks,2007,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+|Telecine
 tt1615918,Alvin and the Chipmunks: Chipwrecked,2011,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
 tt2974918,Alvin and the Chipmunks: The Road Chip,2015,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
@@ -843,13 +680,12 @@ tt1430607,Arthur Christmas,2011,Universal+,2026-12-31,JustWatch,
 tt2094766,Assassin's Creed,2016,Universal+,2026-12-31,JustWatch,Paramount+|Telecine
 tt0375568,Astro Boy,2009,Universal+,2026-12-31,JustWatch,
 tt2261287,Ballerina,2016,Universal+,2026-12-31,JustWatch,Netflix
-tt15791034,Barbarian,2022,Universal+,2026-12-31,JustWatch,Paramount+|Telecine
 tt0208003,Big Momma's House,2000,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+|Telecine
 tt0421729,Big Momma's House 2,2006,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
 tt1464174,"Big Mommas: Like Father, Like Son",2011,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
-tt1727824,Bohemian Rhapsody,2018,Universal+,2026-12-31,JustWatch,Telecine
+tt1727824,Bohemian Rhapsody,2018,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+|Telecine
 tt1489887,Booksmart,2019,Universal+,2026-12-31,JustWatch,
-tt0901476,Bride Wars,2009,Universal+,2026-12-31,JustWatch,Paramount+|Telecine
+tt0901476,Bride Wars,2009,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+|Telecine
 tt1473832,Bridget Jones's Baby,2016,Universal+,2026-12-31,JustWatch,Telecine
 tt0243155,Bridget Jones's Diary,2001,Universal+,2026-12-31,JustWatch,Netflix|Telecine
 tt0317198,Bridget Jones: The Edge of Reason,2004,Universal+,2026-12-31,JustWatch,Telecine
@@ -867,10 +703,10 @@ tt5606664,Doctor Sleep,2019,Universal+,2026-12-31,JustWatch,HBO Max
 tt0829150,Dracula Untold,2014,Universal+,2026-12-31,JustWatch,Prime Video
 tt1343727,Dredd,2012,Universal+,2026-12-31,JustWatch,
 tt0195714,Final Destination,2000,Universal+,2026-12-31,JustWatch,Netflix|HBO Max
-tt0083944,First Blood,1982,Universal+,2026-12-31,JustWatch,
-tt0369436,Four Christmases,2008,Universal+,2026-12-31,JustWatch,Disney+
-tt0486583,Fred Claus,2007,Universal+,2026-12-31,JustWatch,HBO Max|Disney+
-tt0329101,Freddy vs. Jason,2003,Universal+,2026-12-31,JustWatch,
+tt0083944,First Blood,1982,Universal+,2026-12-31,JustWatch,Telecine
+tt0369436,Four Christmases,2008,Universal+,2026-12-31,JustWatch,Netflix
+tt0486583,Fred Claus,2007,Universal+,2026-12-31,JustWatch,Netflix|HBO Max
+tt0329101,Freddy vs. Jason,2003,Universal+,2026-12-31,JustWatch,HBO Max
 tt0101917,Freddy's Dead: The Final Nightmare,1991,Universal+,2026-12-31,JustWatch,
 tt0080761,Friday the 13th,1980,Universal+,2026-12-31,JustWatch,
 tt0087332,Ghostbusters,1984,Universal+,2026-12-31,JustWatch,HBO Max
@@ -885,10 +721,7 @@ tt1646971,How to Train Your Dragon 2,2014,Universal+,2026-12-31,JustWatch,Netfli
 tt1637688,In Time,2011,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
 tt2911666,John Wick,2014,Universal+,2026-12-31,JustWatch,Netflix|Telecine
 tt4425200,John Wick: Chapter 2,2017,Universal+,2026-12-31,JustWatch,Netflix|Telecine
-tt6146586,John Wick: Chapter 3 - Parabellum,2019,Universal+,2026-12-31,JustWatch,Netflix
-tt10366206,John Wick: Chapter 4,2023,Universal+,2026-12-31,JustWatch,Telecine
-tt0274166,Johnny English,2003,Universal+,2026-12-31,JustWatch,Telecine
-tt6921996,Johnny English Strikes Again,2018,Universal+,2026-12-31,JustWatch,Telecine
+tt6146586,John Wick: Chapter 3 - Parabellum,2019,Universal+,2026-12-31,JustWatch,Netflix|Prime Video|Telecine
 tt0266697,Kill Bill: Vol. 1,2003,Universal+,2026-12-31,JustWatch,
 tt0378194,Kill Bill: Vol. 2,2004,Universal+,2026-12-31,JustWatch,
 tt3850590,Krampus,2015,Universal+,2026-12-31,JustWatch,
@@ -903,7 +736,7 @@ tt0328107,Man on Fire,2004,Universal+,2026-12-31,JustWatch,Prime Video|Paramount
 tt0822832,Marley & Me,2008,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+|Telecine
 tt1001526,Megamind,2010,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
 tt0209144,Memento,2000,Universal+,2026-12-31,JustWatch,
-tt0790686,Mirrors,2008,Universal+,2026-12-31,JustWatch,
+tt0790686,Mirrors,2008,Universal+,2026-12-31,JustWatch,Prime Video
 tt7979580,Mitchells Vs. The Machines,2021,Universal+,2026-12-31,JustWatch,Netflix
 tt0356910,Mr. & Mrs. Smith,2005,Universal+,2026-12-31,JustWatch,Netflix|Prime Video|Paramount+|Telecine
 tt4131800,My Little Pony: The Movie,2017,Universal+,2026-12-31,JustWatch,
@@ -911,7 +744,8 @@ tt2024469,Non-Stop,2014,Universal+,2026-12-31,JustWatch,
 tt1151915,Nothing Like the Holidays,2008,Universal+,2026-12-31,JustWatch,
 tt1670345,Now You See Me,2013,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
 tt3110958,Now You See Me 2,2016,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
-tt1483013,Oblivion,2013,Universal+,2026-12-31,JustWatch,Prime Video
+tt1483013,Oblivion,2013,Universal+,2026-12-31,JustWatch,Netflix|Prime Video
+,Os Piratas!,,Universal+,2026-12-31,JustWatch,
 tt1204977,Ouija,2014,Universal+,2026-12-31,JustWatch,Netflix
 tt1563742,Overboard,2018,Universal+,2026-12-31,JustWatch,
 tt0431308,P.S. I Love You,2007,Universal+,2026-12-31,JustWatch,Telecine
@@ -923,8 +757,8 @@ tt5884796,Plane,2023,Universal+,2026-12-31,JustWatch,
 tt1392214,Prisoners,2013,Universal+,2026-12-31,JustWatch,Netflix
 tt1082868,Quarantine,2008,Universal+,2026-12-31,JustWatch,
 tt0790736,R.I.P.D.,2013,Universal+,2026-12-31,JustWatch,
-tt0095956,Rambo III,1988,Universal+,2026-12-31,JustWatch,
-tt0089880,Rambo: First Blood Part II,1985,Universal+,2026-12-31,JustWatch,
+tt0095956,Rambo III,1988,Universal+,2026-12-31,JustWatch,Telecine
+tt0089880,Rambo: First Blood Part II,1985,Universal+,2026-12-31,JustWatch,Telecine
 tt0289765,Red Dragon,2002,Universal+,2026-12-31,JustWatch,
 tt0105236,Reservoir Dogs,1992,Universal+,2026-12-31,JustWatch,
 tt0805647,Roald Dahl's The Witches,2020,Universal+,2026-12-31,JustWatch,
@@ -934,18 +768,15 @@ tt0489270,Saw III,2006,Universal+,2026-12-31,JustWatch,Telecine
 tt0462519,School for Scoundrels,2006,Universal+,2026-12-31,JustWatch,
 tt0114369,Se7en,1995,Universal+,2026-12-31,JustWatch,HBO Max
 tt0387575,Seed of Chucky,2004,Universal+,2026-12-31,JustWatch,
-tt3397884,Sicario,2015,Universal+,2026-12-31,JustWatch,
 tt5758778,Skyscraper,2018,Universal+,2026-12-31,JustWatch,Prime Video|HBO Max|Telecine
 tt1735898,Snow White and the Huntsman,2012,Universal+,2026-12-31,JustWatch,Netflix|Prime Video
 tt0945513,Source Code,2011,Universal+,2026-12-31,JustWatch,
 tt0120177,Spawn,1997,Universal+,2026-12-31,JustWatch,
-tt4633694,Spider-Man: Into the Spider-Verse,2018,Universal+,2026-12-31,JustWatch,Disney+
-tt10872600,Spider-Man: No Way Home,2021,Universal+,2026-12-31,JustWatch,Disney+
+tt4633694,Spider-Man: Into the Spider-Verse,2018,Universal+,2026-12-31,JustWatch,
+tt10872600,Spider-Man: No Way Home,2021,Universal+,2026-12-31,JustWatch,
 tt0103064,Terminator 2: Judgment Day,1991,Universal+,2026-12-31,JustWatch,
-tt1620981,The Addams Family,2019,Universal+,2026-12-31,JustWatch,
-tt11125620,The Addams Family 2,2021,Universal+,2026-12-31,JustWatch,
-tt6095472,The Angry Birds Movie 2,2019,Universal+,2026-12-31,JustWatch,
-tt1596363,The Big Short,2015,Universal+,2026-12-31,JustWatch,Paramount+
+tt6095472,The Angry Birds Movie 2,2019,Universal+,2026-12-31,JustWatch,Netflix
+tt1596363,The Big Short,2015,Universal+,2026-12-31,JustWatch,Prime Video|Paramount+
 tt0258463,The Bourne Identity,2002,Universal+,2026-12-31,JustWatch,Prime Video
 tt1194173,The Bourne Legacy,2012,Universal+,2026-12-31,JustWatch,Prime Video
 tt11858890,The Creator,2023,Universal+,2026-12-31,JustWatch,Netflix|Prime Video|Paramount+|Telecine
@@ -954,12 +785,12 @@ tt2850386,The Croods: A New Age,2020,Universal+,2026-12-31,JustWatch,Prime Video
 tt6133466,The First Purge,2018,Universal+,2026-12-31,JustWatch,Netflix
 tt0865556,The Forbidden Kingdom,2008,Universal+,2026-12-31,JustWatch,
 tt3631112,The Girl on the Train,2016,Universal+,2026-12-31,JustWatch,
-tt2709692,The Grinch,2018,Universal+,2026-12-31,JustWatch,Prime Video
+tt0385752,The Golden Compass,2007,Universal+,2026-12-31,JustWatch,HBO Max
+tt2709692,The Grinch,2018,Universal+,2026-12-31,JustWatch,Netflix|Prime Video
 tt2381991,The Huntsman Winter's War,2016,Universal+,2026-12-31,JustWatch,Netflix
 tt4116284,The Lego Batman Movie,2017,Universal+,2026-12-31,JustWatch,HBO Max
 tt11671006,The Man from Toronto,2022,Universal+,2026-12-31,JustWatch,Netflix
-,The Pirates! In an Adventure with Scientists!,2012,Universal+,2026-12-31,JustWatch,
-tt0337697,The Prince & Me,2004,Universal+,2026-12-31,JustWatch,
+tt0337697,The Prince & Me,2004,Universal+,2026-12-31,JustWatch,Telecine
 tt1663202,The Revenant,2015,Universal+,2026-12-31,JustWatch,Netflix|Prime Video|HBO Max|Paramount+|Telecine
 tt5113040,The Secret Life of Pets 2,2019,Universal+,2026-12-31,JustWatch,Prime Video|Telecine
 tt0443632,The Sentinel,2006,Universal+,2026-12-31,JustWatch,Prime Video
@@ -971,12 +802,12 @@ tt0780653,The Wolfman,2010,Universal+,2026-12-31,JustWatch,Netflix
 tt1245492,This Is the End,2013,Universal+,2026-12-31,JustWatch,
 tt1365519,Tomb Raider,2018,Universal+,2026-12-31,JustWatch,Paramount+
 tt6338498,Vivo,2021,Universal+,2026-12-31,JustWatch,Netflix
-tt0803096,Warcraft,2016,Universal+,2026-12-31,JustWatch,Netflix
+tt0803096,Warcraft,2016,Universal+,2026-12-31,JustWatch,
 tt1588173,Warm Bodies,2013,Universal+,2026-12-31,JustWatch,
 tt0207201,What Women Want,2000,Universal+,2026-12-31,JustWatch,
 tt38263655,2025 Rock & Roll Hall of Fame Induction Ceremony,2025,Disney+,2027-01-01,JustWatch,
 ,2026 Disney Legends Awards Ceremony,2026,Disney+,2027-01-01,JustWatch,
-tt10481868,Black Christmas,2019,Disney+,2027-01-01,JustWatch,
+tt10481868,Black Christmas,2019,Disney+,2027-01-01,JustWatch,Netflix
 tt4701182,Bumblebee,2018,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
 tt2397461,Clifford the Big Red Dog,2021,Disney+,2027-01-01,JustWatch,
 tt0287978,Daredevil,2003,Disney+,2027-01-01,JustWatch,Netflix|Prime Video|Telecine
@@ -989,13 +820,13 @@ tt1229238,Mission: Impossible - Ghost Protocol,2011,Disney+,2027-01-01,JustWatch
 tt0120755,Mission: Impossible II,2000,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
 tt0317919,Mission: Impossible III,2006,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
 tt2381249,Mission: Impossible – Rogue Nation,2015,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
-tt11832046,PAW Patrol: The Movie,2021,Disney+,2027-01-01,JustWatch,Paramount+
+tt11832046,PAW Patrol: The Movie,2021,Disney+,2027-01-01,JustWatch,Paramount+|Universal+
 tt0814255,Percy Jackson & the Olympians: The Lightning Thief,2010,Disney+,2027-01-01,JustWatch,
 tt0837563,Pet Sematary,2019,Disney+,2027-01-01,JustWatch,Paramount+
 tt0267913,Scooby-Doo,2002,Disney+,2027-01-01,JustWatch,HBO Max
 tt0331632,Scooby-Doo 2: Monsters Unleashed,2004,Disney+,2027-01-01,JustWatch,HBO Max
-tt15474916,Smile,2022,Disney+,2027-01-01,JustWatch,Universal+
-tt2709692,The Grinch,2018,Disney+,2027-01-01,JustWatch,Prime Video
+tt15474916,Smile,2022,Disney+,2027-01-01,JustWatch,Netflix|Universal+
+tt2709692,The Grinch,2018,Disney+,2027-01-01,JustWatch,Netflix|Prime Video
 tt13320622,The Lost City,2022,Disney+,2027-01-01,JustWatch,Paramount+|Universal+
 tt0059742,The Sound of Music,1965,Disney+,2027-01-01,JustWatch,
 tt0418279,Transformers,2007,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
@@ -1003,147 +834,7 @@ tt2109248,Transformers: Age of Extinction,2014,Disney+,2027-01-01,JustWatch,Netf
 tt1399103,Transformers: Dark of the Moon,2011,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
 tt1055369,Transformers: Revenge of the Fallen,2009,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
 tt3371366,Transformers: The Last Knight,2017,Disney+,2027-01-01,JustWatch,Netflix|Paramount+|Universal+
-tt8294204,A Dangerous Son,2018,HBO Max,2027-01-01,JustWatch,
-tt0808232,A Dog Year,2009,HBO Max,2027-01-01,JustWatch,
-tt5144072,A Girl in the River: The Price of Forgiveness,2015,HBO Max,2027-01-01,JustWatch,
-tt3983732,A Good Job: Stories of the FDNY,2014,HBO Max,2027-01-01,JustWatch,
-tt0448992,Angel Rodriguez,2005,HBO Max,2027-01-01,JustWatch,
-tt11916166,Baby God,2020,HBO Max,2027-01-01,JustWatch,
-tt8206668,Bad Education,2019,HBO Max,2027-01-01,JustWatch,
-tt1291580,Behind the Candelabra,2013,HBO Max,2027-01-01,JustWatch,
-tt0470732,Bernard and Doris,2006,HBO Max,2027-01-01,JustWatch,
-tt3704352,Bessie,2015,HBO Max,2027-01-01,JustWatch,
-tt1600656,Bill Maher: But I'm Not Wrong,2010,HBO Max,2027-01-01,JustWatch,
-tt3918650,Bill Maher: Live from D.C.,2014,HBO Max,2027-01-01,JustWatch,
-tt1039915,Bill Maher: The Decider,2007,HBO Max,2027-01-01,JustWatch,
-tt0377515,Bill Maher: Victory Begins at Home,2003,HBO Max,2027-01-01,JustWatch,
-tt3383040,Billy Crystal: 700 Sundays,2014,HBO Max,2027-01-01,JustWatch,
-tt13937354,Black Art: In the Absence of Light,2021,HBO Max,2027-01-01,JustWatch,
-tt0138326,Black Cat Run,1998,HBO Max,2027-01-01,JustWatch,
-tt0109294,Blind Justice,1994,HBO Max,2027-01-01,JustWatch,
-tt1091744,Bob Saget: That Ain't Right,2007,HBO Max,2027-01-01,JustWatch,
-tt0255851,Boycott,2001,HBO Max,2027-01-01,JustWatch,
-tt9275202,Breslin and Hamill: Deadline Artists,2018,HBO Max,2027-01-01,JustWatch,
-tt9308256,Bully. Coward. Victim: The Story of Roy Cohn,2020,HBO Max,2027-01-01,JustWatch,
-tt0821638,Bury My Heart at Wounded Knee,2007,HBO Max,2027-01-01,JustWatch,
-tt10720210,Buzz,2019,HBO Max,2027-01-01,JustWatch,
-tt0899052,Capturing Mary,2007,HBO Max,2027-01-01,JustWatch,
-tt0101550,Cast a Deadly Spell,1991,HBO Max,2027-01-01,JustWatch,
-tt0806136,Children of God: Lost and Found,2007,HBO Max,2027-01-01,JustWatch,
-tt6794460,Chris Gethard: Career Suicide,2017,HBO Max,2027-01-01,JustWatch,
-tt0206636,Chris Rock: Bigger & Blacker,1999,HBO Max,2027-01-01,JustWatch,
-tt1213574,Chris Rock: Kill the Messenger,2008,HBO Max,2027-01-01,JustWatch,
-tt0405832,Chris Rock: Never Scared,2004,HBO Max,2027-01-01,JustWatch,
-tt1623742,Cinema Verite,2011,HBO Max,2027-01-01,JustWatch,
-tt0112681,Citizen X,1995,HBO Max,2027-01-01,JustWatch,
-tt5617554,Class Divide,2016,HBO Max,2027-01-01,JustWatch,
-tt2279864,Clear History,2013,HBO Max,2027-01-01,JustWatch,
-tt0115138,Code Name: Wolverine,1996,HBO Max,2027-01-01,JustWatch,
-tt4608402,Confirmation,2016,HBO Max,2027-01-01,JustWatch,
-tt0266425,Conspiracy,2001,HBO Max,2027-01-01,JustWatch,
-tt14057586,Covid Diaries NYC,2021,HBO Max,2027-01-01,JustWatch,
-tt11668320,"Crazy, Not Insane",2020,HBO Max,2027-01-01,JustWatch,
-tt3449252,Crisis Hotline: Veterans Press 1,2013,HBO Max,2027-01-01,JustWatch,
-tt1114667,D.L. Hughley: Unapologetic,2007,HBO Max,2027-01-01,JustWatch,
-tt11265724,Dan Soder: Son of a Gary,2019,HBO Max,2027-01-01,JustWatch,
-tt0867149,Dane Cook: Vicious Circle,2006,HBO Max,2027-01-01,JustWatch,
-tt1151813,Dave Attell: Captain Miserable,2007,HBO Max,2027-01-01,JustWatch,
-tt0251654,Dave Chappelle: Killin' Them Softly,2000,HBO Max,2027-01-01,JustWatch,
-tt0251656,David Cross: The Pride Is Back,1999,HBO Max,2027-01-01,JustWatch,
-tt0106676,Daybreak,1993,HBO Max,2027-01-01,JustWatch,
-tt4943998,Deadwood: The Movie,2019,HBO Max,2027-01-01,JustWatch,
 tt36589903,Dear Ms.: A Revolution in Print,2025,HBO Max,2027-01-01,JustWatch,
-tt0770742,Dennis Miller: All In,2006,HBO Max,2027-01-01,JustWatch,
-tt9278508,Diagnosis Bipolar: Five Families Search for Answers,2010,HBO Max,2027-01-01,JustWatch,
-,Different Worlds: An Interracial Love Story,1992,HBO Max,2027-01-01,JustWatch,
-tt0271461,Dinner with Friends,2001,HBO Max,2027-01-01,JustWatch,
-tt1331305,Dirty Driving: Thundercars Of Indiana,2008,HBO Max,2027-01-01,JustWatch,
-tt0101757,Don't Tell Mom the Babysitter's Dead,1991,HBO Max,2027-01-01,JustWatch,
-tt0451041,Dope Sick Love,2005,HBO Max,2027-01-01,JustWatch,
-tt8563704,Drew Michael,2018,HBO Max,2027-01-01,JustWatch,
-tt0119030,Dying to Be Perfect: The Ellen Hart Pena Story,1996,HBO Max,2027-01-01,JustWatch,
-tt0995036,Einstein and Eddington,2008,HBO Max,2027-01-01,JustWatch,
-tt0099493,El Diablo,1990,HBO Max,2027-01-01,JustWatch,
-tt1649320,El espíritu de la salsa,2010,HBO Max,2027-01-01,JustWatch,
-tt0363589,Elephant,2003,HBO Max,2027-01-01,JustWatch,
-tt0365156,Ellen DeGeneres: Here and Now,2003,HBO Max,2027-01-01,JustWatch,
-tt0251070,Ellen DeGeneres: The Beginning,2000,HBO Max,2027-01-01,JustWatch,
-tt7455360,Every Brilliant Thing,2016,HBO Max,2027-01-01,JustWatch,
-tt0365020,Everyday People,2004,HBO Max,2027-01-01,JustWatch,
-tt0151734,Excellent Cadavers,1999,HBO Max,2027-01-01,JustWatch,
-tt13890392,Fake Famous,2021,HBO Max,2027-01-01,JustWatch,
-,Fellow Traveller,1989,HBO Max,2027-01-01,JustWatch,
-tt4861558,Ferrell Takes the Field,2015,HBO Max,2027-01-01,JustWatch,
-tt10720568,Finding the Way Home,2019,HBO Max,2027-01-01,JustWatch,
-tt2615134,First Cousin Once Removed,2012,HBO Max,2027-01-01,JustWatch,
-tt4978510,Flight of the Conchords: Live in London,2018,HBO Max,2027-01-01,JustWatch,
-tt0132165,Flypaper,1999,HBO Max,2027-01-01,JustWatch,
-tt1671630,For Neda,2010,HBO Max,2027-01-01,JustWatch,
-tt0104288,"For Richer, for Poorer",1992,HBO Max,2027-01-01,JustWatch,
-tt0910554,Frequently Asked Questions About Time Travel,2009,HBO Max,2027-01-01,JustWatch,
-tt0953404,Friends of God: A Road Trip with Alexandra Pelosi,2007,HBO Max,2027-01-01,JustWatch,
-tt1848902,Game Change,2012,HBO Max,2027-01-01,JustWatch,
-tt10409666,Gary Gulman: The Great Depresh,2019,HBO Max,2027-01-01,JustWatch,
-tt2795078,Gasland Part II,2013,HBO Max,2027-01-01,JustWatch,
-tt2270274,"George Lopez: It's Not Me, It's You",2012,HBO Max,2027-01-01,JustWatch,
-tt7259600,George Lopez: The Wall,2017,HBO Max,2027-01-01,JustWatch,
-tt0912585,Ghosts of Abu Ghraib,2007,HBO Max,2027-01-01,JustWatch,
-tt0123865,Gia,1998,HBO Max,2027-01-01,JustWatch,
-tt0758751,Grey Gardens,2009,HBO Max,2027-01-01,JustWatch,
-tt1010267,Hard As Nails,2007,HBO Max,2027-01-01,JustWatch,
-tt4797524,Hard Times at Douglass High: A No Child Left Behind Report Card,2008,HBO Max,2027-01-01,JustWatch,
-tt2223810,Hard Times: Lost on Long Island,2012,HBO Max,2027-01-01,JustWatch,
-tt0388996,Heir To An Execution,2004,HBO Max,2027-01-01,JustWatch,
-tt3762944,Hello Ladies: The Movie,2014,HBO Max,2027-01-01,JustWatch,
-tt0423455,Hemingway & Gellhorn,2012,HBO Max,2027-01-01,JustWatch,
-tt5331776,"Heroin: Cape Cod, USA",2015,HBO Max,2027-01-01,JustWatch,
-tt5497132,Homegrown: The Counter-Terror Dilemma,2016,HBO Max,2027-01-01,JustWatch,
-,Hostile Waters,1997,HBO Max,2027-01-01,JustWatch,
-tt6794374,I Am Evidence,2017,HBO Max,2027-01-01,JustWatch,
-tt0110094,I Spy Returns,1994,HBO Max,2027-01-01,JustWatch,
-tt6341668,Icebox,2018,HBO Max,2027-01-01,JustWatch,
-tt0113399,In Pursuit of Honor,1995,HBO Max,2027-01-01,JustWatch,
-tt0119362,In the Gloaming,1997,HBO Max,2027-01-01,JustWatch,
-tt13648230,In the Same Breath,2021,HBO Max,2027-01-01,JustWatch,
-tt0113421,Indictment: The McMartin Trial,1995,HBO Max,2027-01-01,JustWatch,
-tt0992993,Into the Storm,2009,HBO Max,2027-01-01,JustWatch,
-tt0338139,Iron Jawed Angels,2004,HBO Max,2027-01-01,JustWatch,
-tt7029788,It Will be Chaos,2018,HBO Max,2027-01-01,JustWatch,
-tt7897122,It's a Hard Truth Ain't It,2018,HBO Max,2027-01-01,JustWatch,
-tt7689958,Jane Fonda in Five Acts,2018,HBO Max,2027-01-01,JustWatch,
-tt6669086,Jerrod Carmichael: 8,2017,HBO Max,2027-01-01,JustWatch,
-tt3741146,Jerrod Carmichael: Love at the Store,2014,HBO Max,2027-01-01,JustWatch,
-tt0899109,Joe's Palace,2007,HBO Max,2027-01-01,JustWatch,
-tt11459818,John Early: Now More Than Ever,2023,HBO Max,2027-01-01,JustWatch,
-tt8289196,John McCain: For Whom the Bell Tolls,2018,HBO Max,2027-01-01,JustWatch,
-tt0099904,Judgment,1990,HBO Max,2027-01-01,JustWatch,
-tt12041084,Kill Chain: The Cyber War on America's Elections,2020,HBO Max,2027-01-01,JustWatch,
-tt7689960,King in the Wilderness,2018,HBO Max,2027-01-01,JustWatch,
-tt0119489,L.A. Johns,1997,HBO Max,2027-01-01,JustWatch,
-tt0173974,Lansky,1999,HBO Max,2027-01-01,JustWatch,
-tt0218388,Larry David: Curb Your Enthusiasm,1999,HBO Max,2027-01-01,JustWatch,
-tt0403217,Last Days,2005,HBO Max,2027-01-01,JustWatch,
-tt0113629,Legacy of Sin: The William Coit Story,1995,HBO Max,2027-01-01,JustWatch,
-tt0414224,Lewis Black: Black on Broadway,2004,HBO Max,2027-01-01,JustWatch,
-tt8923510,Simple as Water,2021,HBO Max,2027-01-01,JustWatch,
-tt0115875,The Cherokee Kid,1996,HBO Max,2027-01-01,JustWatch,
-tt2934036,The Cheshire Murders,2013,HBO Max,2027-01-01,JustWatch,
-tt0104050,The Danger of Love: The Carolyn Warmus Story,1992,HBO Max,2027-01-01,JustWatch,
-tt12363832,The Day Sports Stood Still,2021,HBO Max,2027-01-01,JustWatch,
-tt0123036,The Devil's Child,1997,HBO Max,2027-01-01,JustWatch,
-tt0402162,The End,2004,HBO Max,2027-01-01,JustWatch,
-tt0109730,The Enemy Within,1994,HBO Max,2027-01-01,JustWatch,
-tt0368725,The Fever,2004,HBO Max,2027-01-01,JustWatch,
-tt0314097,The Gathering Storm,2002,HBO Max,2027-01-01,JustWatch,
-tt5686132,The Immortal Life of Henrietta Lacks,2017,HBO Max,2027-01-01,JustWatch,
-tt8488126,The Inventor: Out for Blood in Silicon Valley,2019,HBO Max,2027-01-01,JustWatch,
-tt0171410,The Jack Bull,1999,HBO Max,2027-01-01,JustWatch,
-tt0257850,The Laramie Project,2002,HBO Max,2027-01-01,JustWatch,
-tt13415790,The Last Cruise,2021,HBO Max,2027-01-01,JustWatch,
-tt0104690,The Last of His Tribe,1992,HBO Max,2027-01-01,JustWatch,
-tt0110307,The Last Outlaw,1993,HBO Max,2027-01-01,JustWatch,
-tt1487120,The Last Truck: Closing of a GM Plant,2012,HBO Max,2027-01-01,JustWatch,
-tt0116835,The Late Shift,1996,HBO Max,2027-01-01,JustWatch,
 tt11999602,Actual People,2023,MUBI,2027-01-01,JustWatch=2027-01-01; MUBI dataset (kubi2021)=2027-01-03,
 tt19891040,This Closeness,2024,MUBI,2027-01-01,JustWatch=2027-01-01; MUBI dataset (kubi2021)=2027-01-03,
 tt9015178,ゴジラ,1984,MUBI,2027-01-01,MUBI dataset (kubi2021),
@@ -1154,6 +845,7 @@ tt26677014,The Penguin Lessons,2025,Prime Video,2027-01-01,JustWatch,
 tt1111422,The Taking of Pelham 1 2 3,2009,Prime Video,2027-01-01,JustWatch,
 tt5161376,Tonight She Comes,2018,Prime Video,2027-01-01,JustWatch,
 tt3470600,Sing,2016,Universal+,2027-01-01,JustWatch,Netflix|Prime Video|Telecine
+tt50760729,The Wonderful World of Disney: Holiday Spectacular,2024,Disney+,2027-01-02,JustWatch,
 tt10548174,28 Years Later,2025,HBO Max,2027-01-02,JustWatch,
 tt1002563,The Young Messiah,2016,Telecine,2027-01-04,JustWatch,Prime Video
 tt28939681,A Weekend to Forget,2023,Prime Video,2027-01-05,JustWatch,
@@ -1173,6 +865,7 @@ tt2076822,Chaos Walking,2021,Universal+,2027-01-08,JustWatch,
 tt0455407,The Crazies,2010,Universal+,2027-01-08,JustWatch,
 tt32149847,Drop,2025,Prime Video,2027-01-09,JustWatch,
 tt4255304,The Void,2016,Prime Video,2027-01-09,JustWatch,
+tt0271383,O Auto da Compadecida,2000,Telecine,2027-01-09,JustWatch,
 tt0383216,The Pink Panther,2006,Universal+,2027-01-09,JustWatch,
 tt0838232,The Pink Panther 2,2009,Universal+,2027-01-09,JustWatch,
 tt0482603,Space Chimps,2008,Universal+,2027-01-10,JustWatch,
@@ -1183,10 +876,190 @@ tt16374352,The Blind,2023,Prime Video,2027-01-13,JustWatch,
 tt33338383,Christmas in the Spotlight,2024,HBO Max,2027-01-14,JustWatch,
 tt4045450,I Know What You Did Last Summer,2025,HBO Max,2027-01-14,JustWatch,
 tt0074486,Eraserhead,1977,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,Telecine
+tt13710226,Koozhangal,2023,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,
 tt0116922,Lost Highway,1997,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,
 tt0105665,Twin Peaks: Fire Walk with Me,1992,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,Telecine
 tt5334704,Twin Peaks: The Missing Pieces,2014,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,
-tt13710226,கூழாங்கல்,2021,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,
 tt0453795,牛皮,2006,MUBI,2027-01-14,JustWatch=2027-01-14; MUBI dataset (kubi2021)=2027-01-16,
 tt10651230,Chłopi,2023,Prime Video,2027-01-14,JustWatch,
 tt28151876,Re la gun tang,2024,Prime Video,2027-01-14,JustWatch,
+tt20192230,Green Lantern: Beware My Power,2022,HBO Max,2027-01-15,JustWatch,
+tt1683043,Green Lantern: Emerald Knights,2011,HBO Max,2027-01-15,JustWatch,
+tt1384590,Green Lantern: First Flight,2009,HBO Max,2027-01-15,JustWatch,
+tt1324999,The Twilight Saga: Breaking Dawn - Part 1,2011,Universal+,2027-01-15,JustWatch,Prime Video|Telecine
+tt1673434,The Twilight Saga: Breaking Dawn - Part 2,2012,Universal+,2027-01-15,JustWatch,Prime Video|Telecine
+tt1259571,The Twilight Saga: New Moon,2009,Universal+,2027-01-15,JustWatch,Prime Video|Telecine
+tt6587640,Trolls World Tour,2020,Universal+,2027-01-15,JustWatch,Prime Video|Telecine
+tt1099212,Twilight,2008,Universal+,2027-01-15,JustWatch,Prime Video|Telecine
+tt30454602,Den sista resan,2024,Prime Video,2027-01-16,JustWatch,
+tt0111282,Stargate,1994,Universal+,2027-01-16,JustWatch,
+tt1291584,Warrior,2011,Universal+,2027-01-16,JustWatch,
+tt0448115,Shazam!,2019,HBO Max,2027-01-17,JustWatch,Prime Video
+tt17127518,O Amante de Júlia,2022,Telecine,2027-01-17,JustWatch,
+tt1326238,Backlight,2010,Prime Video,2027-01-18,JustWatch,
+tt22490938,Half Heaven,2023,Prime Video,2027-01-18,JustWatch,
+tt15268244,Joy Ride,2023,Telecine,2027-01-18,JustWatch,
+tt33247023,Splitsville,2025,Prime Video,2027-01-20,JustWatch,
+tt0106582,Cliffhanger,1993,Universal+,2027-01-22,JustWatch,
+tt0314331,Love Actually,2003,Universal+,2027-01-22,JustWatch,Prime Video
+tt1245526,RED,2010,Universal+,2027-01-22,JustWatch,Telecine
+tt1821694,RED 2,2013,Universal+,2027-01-22,JustWatch,Telecine
+tt4532826,Robin Hood,2018,Universal+,2027-01-22,JustWatch,
+tt26581740,Weapons,2025,HBO Max,2027-01-23,JustWatch,
+tt23872640,Dirty Angels,2024,Prime Video,2027-01-23,JustWatch,
+tt10078772,Flight Risk,2025,Prime Video,2027-01-23,JustWatch,
+tt7599146,Sound of Freedom,2023,Prime Video,2027-01-23,JustWatch,
+tt0083658,Blade Runner,1982,Prime Video,2027-01-25,JustWatch,HBO Max
+tt10160976,The Nun II,2023,HBO Max,2027-01-26,JustWatch,Universal+
+tt1137996,Anaconda 3: Offspring,2008,Prime Video,2027-01-26,JustWatch,Netflix
+tt2095649,Grace of Monaco,2014,Prime Video,2027-01-26,JustWatch,
+tt20234774,Wicked Little Letters,2024,Prime Video,2027-01-26,JustWatch,
+tt1753383,A Dog's Purpose,2017,Telecine,2027-01-26,JustWatch,
+tt21346758,Truth and Lies: The Last Gangster,2022,Disney+,2027-01-27,JustWatch,
+tt1650048,Laurence Anyways,2012,MUBI,2027-01-27,JustWatch=2027-01-27; MUBI dataset (kubi2021)=2027-01-29,
+tt2427892,Tom à la ferme,2014,MUBI,2027-01-27,JustWatch=2027-01-27; MUBI dataset (kubi2021)=2027-01-29,
+tt3917710,The Baker,2023,Prime Video,2027-01-27,JustWatch,
+tt18108824,The Friend,2025,Prime Video,2027-01-27,JustWatch,
+tt7959138,10 Lives,2024,Universal+,2027-01-28,JustWatch,
+tt6491178,Dragged Across Concrete,2019,HBO Max,2027-01-29,JustWatch,
+tt1037705,The Book of Eli,2010,Universal+,2027-01-29,JustWatch,HBO Max
+tt0454065,La antena,2007,MUBI,2027-01-30,JustWatch=2027-01-30; MUBI dataset (kubi2021)=2029-02-01,
+tt13109862,Matt and Mara,2024,MUBI,2027-01-30,JustWatch=2027-01-30; MUBI dataset (kubi2021)=2027-02-01,
+tt9883832,Moonage Daydream,2022,MUBI,2027-01-30,JustWatch=2027-01-30; MUBI dataset (kubi2021)=2027-02-01,
+tt24068064,Reality,2023,MUBI,2027-01-30,JustWatch=2027-01-30; MUBI dataset (kubi2021)=2027-02-01,Netflix
+tt0109045,"The Adventures of Priscilla, Queen of the Desert",1994,MUBI,2027-01-30,JustWatch=2027-01-30; MUBI dataset (kubi2021)=2027-02-01,
+tt4949324,मोहल्ला अस्सी,2018,Prime Video,2027-01-30,JustWatch,
+tt0864835,Mr. Peabody & Sherman,2014,Telecine,2027-01-30,JustWatch,
+tt21974122,A Christmas Spark,2022,HBO Max,2027-01-31,JustWatch,
+tt28038993,"Algún día, en algún lugar",2024,HBO Max,2027-01-31,JustWatch,
+tt0146838,Any Given Sunday,1999,HBO Max,2027-01-31,JustWatch,
+tt1620935,Bleed for This,2016,HBO Max,2027-01-31,JustWatch,
+tt0061418,Bonnie and Clyde,1967,HBO Max,2027-01-31,JustWatch,
+tt0062765,Bullitt,1968,HBO Max,2027-01-31,JustWatch,
+tt1823672,Chappie,2015,HBO Max,2027-01-31,JustWatch,Netflix
+tt0090859,Cobra,1986,HBO Max,2027-01-31,JustWatch,
+tt0233469,Collateral Damage,2002,HBO Max,2027-01-31,JustWatch,Netflix
+tt0360486,Constantine,2005,HBO Max,2027-01-31,JustWatch,Universal+
+tt0306685,Cradle 2 the Grave,2003,HBO Max,2027-01-31,JustWatch,
+tt2377322,Deliver Us from Evil,2014,HBO Max,2027-01-31,JustWatch,
+tt0068473,Deliverance,1972,HBO Max,2027-01-31,JustWatch,
+tt0349467,Freedomland,2006,HBO Max,2027-01-31,JustWatch,
+tt0093058,Full Metal Jacket,1987,HBO Max,2027-01-31,JustWatch,
+tt0421206,Gridiron Gang,2006,HBO Max,2027-01-31,JustWatch,
+tt0073092,Hard Times,1975,HBO Max,2027-01-31,JustWatch,Netflix
+tt1341188,How Do You Know,2010,HBO Max,2027-01-31,JustWatch,
+tt0107206,In the Line of Fire,1993,HBO Max,2027-01-31,JustWatch,
+tt2283362,Jumanji: Welcome to the Jungle,2017,HBO Max,2027-01-31,JustWatch,
+tt4916630,Just Mercy,2019,HBO Max,2027-01-31,JustWatch,
+tt0130827,Lola rennt,1998,HBO Max,2027-01-31,JustWatch,
+tt0056193,Lolita,1962,HBO Max,2027-01-31,JustWatch,
+tt0280590,Mr. Deeds,2002,HBO Max,2027-01-31,JustWatch,
+tt0053125,North by Northwest,1959,HBO Max,2027-01-31,JustWatch,
+tt0120784,Payback,1999,HBO Max,2027-01-31,JustWatch,
+tt1084950,Rachel Getting Married,2008,HBO Max,2027-01-31,JustWatch,
+tt0432021,Resident Evil: Extinction,2007,HBO Max,2027-01-31,JustWatch,
+tt0417148,Snakes on a Plane,2006,HBO Max,2027-01-31,JustWatch,
+tt0371246,Spanglish,2004,HBO Max,2027-01-31,JustWatch,
+tt0044079,Strangers on a Train,1951,HBO Max,2027-01-31,JustWatch,
+tt3263904,Sully,2016,HBO Max,2027-01-31,JustWatch,Prime Video
+tt0160009,The Art of War,2000,HBO Max,2027-01-31,JustWatch,
+tt2347285,The Best Christmas Pageant Ever,2024,HBO Max,2027-01-31,JustWatch,
+tt0112579,The Bridges of Madison County,1995,HBO Max,2027-01-31,JustWatch,
+tt0061578,The Dirty Dozen,1967,HBO Max,2027-01-31,JustWatch,
+tt0398165,The Longest Yard,2005,HBO Max,2027-01-31,JustWatch,
+tt0187393,The Patriot,2000,HBO Max,2027-01-31,JustWatch,
+tt0065214,The Wild Bunch,1969,HBO Max,2027-01-31,JustWatch,
+tt3717252,Underworld: Blood Wars,2016,HBO Max,2027-01-31,JustWatch,
+tt0834001,Underworld: Rise of the Lycans,2009,HBO Max,2027-01-31,JustWatch,
+tt0960144,You Don't Mess with the Zohan,2008,HBO Max,2027-01-31,JustWatch,Netflix
+tt11771594,American Pie Presents: Girls' Rules,2020,Prime Video,2027-01-31,JustWatch,
+tt1605630,American Reunion,2012,Prime Video,2027-01-31,JustWatch,
+tt0889583,Brüno,2009,Prime Video,2027-01-31,JustWatch,
+tt0379725,Capote,2005,Prime Video,2027-01-31,JustWatch,
+tt0452608,Death Race,2008,Prime Video,2027-01-31,JustWatch,
+tt11576330,Diavlo,2022,Prime Video,2027-01-31,JustWatch,
+tt5052448,Get Out,2017,Prime Video,2027-01-31,JustWatch,
+tt9636630,Home Sweet Home,2020,Prime Video,2027-01-31,JustWatch,
+tt0425112,Hot Fuzz,2007,Prime Video,2027-01-31,JustWatch,
+tt0892769,How to Train Your Dragon,2010,Prime Video,2027-01-31,JustWatch,Netflix|Telecine
+tt2386490,How to Train Your Dragon: The Hidden World,2019,Prime Video,2027-01-31,JustWatch,Netflix|Telecine
+tt0454848,Inside Man,2006,Prime Video,2027-01-31,JustWatch,Netflix
+tt0080489,La Cage aux folles II,1980,Prime Video,2027-01-31,JustWatch,
+tt0093493,Mannequin,1987,Prime Video,2027-01-31,JustWatch,
+tt0050825,Paths of Glory,1957,Prime Video,2027-01-31,JustWatch,
+tt1092026,Paul,2011,Prime Video,2027-01-31,JustWatch,
+tt1152836,Public Enemies,2009,Prime Video,2027-01-31,JustWatch,
+tt4972582,Split,2016,Prime Video,2027-01-31,JustWatch,Telecine
+tt0929629,Stargate: Continuum,2008,Prime Video,2027-01-31,JustWatch,
+tt0942903,Stargate: The Ark of Truth,2008,Prime Video,2027-01-31,JustWatch,
+tt0051411,The Big Country,1958,Prime Video,2027-01-31,JustWatch,
+tt1488555,The Change-Up,2011,Prime Video,2027-01-31,JustWatch,
+tt0368836,The Lazarus Child,2004,Prime Video,2027-01-31,JustWatch,
+tt0048424,The Night of the Hunter,1955,Prime Video,2027-01-31,JustWatch,
+tt6294822,The Post,2017,Prime Video,2027-01-31,JustWatch,
+tt0493464,Wanted,2008,Prime Video,2027-01-31,JustWatch,
+tt8079248,Yesterday,2019,Prime Video,2027-01-31,JustWatch,
+tt8201852,You Should Have Left,2020,Prime Video,2027-01-31,JustWatch,
+tt0322259,2 Fast 2 Furious,2003,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt13223398,Beast,2022,Telecine,2027-01-31,JustWatch,
+tt3553976,Captain Fantastic,2016,Telecine,2027-01-31,JustWatch,
+tt0413099,Evan Almighty,2007,Telecine,2027-01-31,JustWatch,
+tt5433138,F9,2021,Telecine,2027-01-31,JustWatch,Prime Video|Universal+
+tt1013752,Fast & Furious,2009,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt1905041,Fast & Furious 6,2013,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt6806448,Fast & Furious Presents: Hobbs & Shaw,2019,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|HBO Max|Universal+
+tt1596343,Fast Five,2011,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt2820852,Furious 7,2015,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|HBO Max|Universal+
+tt1216492,Leap Year,2010,Telecine,2027-01-31,JustWatch,
+tt0054215,Psycho,1960,Telecine,2027-01-31,JustWatch,
+tt0448694,Puss in Boots,2011,Telecine,2027-01-31,JustWatch,Netflix
+tt0047396,Rear Window,1954,Telecine,2027-01-31,JustWatch,
+tt6906292,Retribution,2023,Telecine,2027-01-31,JustWatch,Netflix|Prime Video
+tt0126029,Shrek,2001,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt0298148,Shrek 2,2004,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt0892791,Shrek Forever After,2010,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt0413267,Shrek the Third,2007,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt0060120,The Appaloosa,1966,Telecine,2027-01-31,JustWatch,
+tt1488555,The Change-Up,2011,Telecine,2027-01-31,JustWatch,
+tt0232500,The Fast and the Furious,2001,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt0463985,The Fast and the Furious: Tokyo Drift,2006,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|Universal+
+tt4630562,The Fate of the Furious,2017,Telecine,2027-01-31,JustWatch,Netflix|Prime Video|HBO Max|Universal+
+tt1051906,The Invisible Man,2020,Telecine,2027-01-31,JustWatch,Prime Video
+tt0372532,The Wedding Date,2005,Telecine,2027-01-31,JustWatch,
+tt1586265,What to Expect When You're Expecting,2012,Telecine,2027-01-31,JustWatch,
+tt12593682,Bullet Train,2022,Universal+,2027-01-31,JustWatch,
+tt0381061,Casino Royale,2006,Universal+,2027-01-31,JustWatch,
+tt1840309,Divergent,2014,Universal+,2027-01-31,JustWatch,
+tt0361748,Inglourious Basterds,2009,Universal+,2027-01-31,JustWatch,Prime Video
+tt2908446,Insurgent,2015,Universal+,2027-01-31,JustWatch,
+tt2382320,No Time to Die,2021,Universal+,2027-01-31,JustWatch,
+tt0830515,Quantum of Solace,2008,Universal+,2027-01-31,JustWatch,
+tt1074638,Skyfall,2012,Universal+,2027-01-31,JustWatch,
+tt2379713,Spectre,2015,Universal+,2027-01-31,JustWatch,
+tt0338751,The Aviator,2004,Universal+,2027-01-31,JustWatch,
+tt3410834,The Divergent Series: Allegiant,2016,Universal+,2027-01-31,JustWatch,
+tt0356470,A Cinderella Story,2004,Disney+,2027-02-01,JustWatch,Netflix|HBO Max
+tt6644200,A Quiet Place,2018,Disney+,2027-02-01,JustWatch,Netflix|Paramount+
+tt8179024,Body Cam,2020,Disney+,2027-02-01,JustWatch,Paramount+
+tt12718300,"Confess, Fletch",2022,Disney+,2027-02-01,JustWatch,
+tt0319343,Elf,2003,Disney+,2027-02-01,JustWatch,Netflix|Prime Video
+tt0369436,Four Christmases,2008,Disney+,2027-02-01,JustWatch,Netflix
+tt0486583,Fred Claus,2007,Disney+,2027-02-01,JustWatch,Netflix|HBO Max
+tt0366548,Happy Feet,2006,Disney+,2027-02-01,JustWatch,HBO Max|Universal+
+tt0290002,Meet the Fockers,2004,Disney+,2027-02-01,JustWatch,Universal+
+tt0212338,Meet the Parents,2000,Disney+,2027-02-01,JustWatch,Universal+
+tt5109784,mother!,2017,Disney+,2027-02-01,JustWatch,
+tt6320628,Spider-Man: Far from Home,2019,Disney+,2027-02-01,JustWatch,Netflix|Universal+
+tt4633694,Spider-Man: Into the Spider-Verse,2018,Disney+,2027-02-01,JustWatch,
+tt10872600,Spider-Man: No Way Home,2021,Disney+,2027-02-01,JustWatch,
+tt4624424,Storks,2016,Disney+,2027-02-01,JustWatch,HBO Max|Universal+
+tt3949660,Teenage Mutant Ninja Turtles: Out of the Shadows,2016,Disney+,2027-02-01,JustWatch,Netflix|Paramount+|Universal+
+tt0948470,The Amazing Spider-Man,2012,Disney+,2027-02-01,JustWatch,HBO Max
+tt1872181,The Amazing Spider-Man 2,2014,Disney+,2027-02-01,JustWatch,HBO Max
+tt0408839,The Heartbreak Kid,2007,Disney+,2027-02-01,JustWatch,
+tt0942385,Tropic Thunder,2008,Disney+,2027-02-01,JustWatch,Paramount+
+tt0093477,Making Mr. Right,1987,MUBI,2027-02-01,MUBI dataset (kubi2021),
+tt10686204,Pino,2020,MUBI,2027-02-01,MUBI dataset (kubi2021),
+tt28499644,Orisa,2023,Prime Video,2027-02-01,JustWatch,
+tt2520046,Madraza,2017,Disney+,2027-02-02,JustWatch,
+tt8521778,Bob Marley: One Love,2024,Telecine,2027-02-02,JustWatch,
